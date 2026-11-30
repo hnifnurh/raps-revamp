@@ -1842,7 +1842,7 @@ dialog.lc .aiq button{white-space:nowrap;flex:none}
 .est #jInfo{margin-left:auto;color:var(--mute);font-weight:600;text-align:right}
 .joki .jgo{width:100%;min-height:56px;font-size:18px;justify-content:center}
 @media(max-width:900px){.joki{grid-template-columns:minmax(0,1fr)}.est #jInfo{margin-left:0;text-align:left;flex-basis:100%}}
-@media(max-width:700px){.jchips{gap:8px}.jc{padding:0 12px;font-size:14px;min-height:40px}.joki .lead{display:block!important}.jmore{display:none}.joki .sel{grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);gap:6px}}
+@media(max-width:700px){.jchips{gap:8px}.jc{padding:0 12px;font-size:14px;min-height:40px}.joki .lead{display:none!important}.jmore{display:none}.joki .sel{grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);gap:6px}}
 
 /* angka: satu baris sejajar, tanpa turun-naik */
 .node.n0,.node.n2,.node.n3{margin-top:0}
@@ -2290,6 +2290,347 @@ dialog.psm[open]{animation:pop .24s ease-out}
 @media(max-width:560px){.acc .pr .p{font-size:19px}.acc h3{font-size:14px}.acc .meta span{font-size:11.5px;padding:0 8px}.acc .thumb .tg{font-size:12px;height:26px;padding:0 10px 0 7px}.acc .thumb .off,.acc .thumb .tier{height:24px;font-size:12px}}
 .acc .pr s.no{text-decoration:none}
 @media(max-width:700px){.gacc{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}.acc{padding:6px;border-radius:16px}.acc .ac2 .btn{font-size:15px}.acc .ac2 .cartb{width:42px}.acc .thumb .tg{max-width:calc(100% - 64px)}}
+
+/* ===== v26: tanpa pill, timeline, FAQ seragam, bawah beranda, jual akun, garansi ===== */
+.page>.crumb{margin-bottom:0;padding-top:4px}
+.page>.crumb+*{margin-top:18px!important}
+/* timeline */
+.flw{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr))}
+.flw li{position:relative;padding:0 14px 0 0;min-width:0}
+.flw .nn{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--yel);color:#0A0F3A;font:700 18px var(--w);box-shadow:0 3px 0 var(--yel-lo);position:relative;z-index:1}
+.flw li:not(:last-child)::after{content:"";position:absolute;top:19px;left:50px;right:10px;height:2px;border-radius:2px;background:repeating-linear-gradient(90deg,rgba(143,180,255,.6) 0 6px,transparent 6px 12px)}
+.flw b{display:block;margin:12px 0 4px;font-size:16px;line-height:1.25}
+.flw p{margin:0;color:#c9d3f5;font-size:14px;line-height:1.5}
+.flw.v{display:flex;flex-direction:column}
+.flw.v li{flex:1;display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;padding:0 0 18px;align-content:start}
+.flw.v li:last-child{flex:none;padding-bottom:0}
+.flw.v .nn{grid-row:span 2}.flw.v b{margin:2px 0 2px}
+.flw.v li:not(:last-child)::after{top:46px;bottom:6px;left:19px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,rgba(143,180,255,.6) 0 6px,transparent 6px 12px)}
+@media(max-width:700px){
+ .flw{display:flex;flex-direction:column}
+ .flw li{flex:none;display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;padding:0 0 16px;align-content:start}
+ .flw li:last-child{padding-bottom:0}
+ .flw .nn{grid-row:span 2}.flw b{margin:2px 0 2px}
+ .flw li:not(:last-child)::after{top:46px;bottom:6px;left:19px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,rgba(143,180,255,.6) 0 6px,transparent 6px 12px)}
+}
+.tlp{padding:20px 22px}
+.tlf{display:flex;justify-content:space-between;align-items:center;gap:12px 18px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.tlf .jrule{margin:0}
+.gx-ck{list-style:none;margin:0;padding:0;display:grid;gap:8px 16px;font-size:14.5px;color:#dbe4ff}
+.gx-ck li{display:flex;align-items:center;gap:8px}
+.gx-ck li::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2304210f' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+.gx-ck.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* FAQ seragam */
+.faq3 details,#faqList details{border:1px solid var(--line2)!important;border-radius:16px;background:rgba(4,12,44,.72);margin:0!important;overflow:hidden}
+.faq3 summary,#faqList summary{display:flex!important;align-items:center;justify-content:space-between;gap:14px;min-height:56px;padding:12px 18px!important;cursor:pointer;font-weight:700;font-size:15.5px!important;line-height:1.35;list-style:none}
+.faq3 summary::-webkit-details-marker,#faqList summary::-webkit-details-marker{display:none}
+.faq3 summary::after,#faqList summary::after{content:"+";float:none;flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(254,229,0,.12);color:var(--yel);font-size:19px;line-height:1}
+.faq3 details[open],#faqList details[open]{border-color:rgba(254,229,0,.45)!important}
+.faq3 details[open] summary::after,#faqList details[open] summary::after{content:"–"}
+.faq3 details p,#faqList details p{margin:0;padding:0 18px 16px;max-width:none;color:#c0cbee;line-height:1.6;font-size:14.5px}
+#faqList{display:grid;gap:10px;margin-top:var(--s3)!important}
+.faq3:not(.fq2):not(#hpFaq){display:grid;gap:10px}
+.fq2,#hpFaq{gap:10px!important}
+/* bawah beranda: dua panel sama tinggi */
+.pf{gap:var(--gap)!important;align-items:stretch!important}
+.pf>div{border-radius:28px;border:1px solid rgba(76,134,255,.35);background:linear-gradient(160deg,rgba(26,40,120,.55),rgba(4,12,44,.9) 55%);padding:clamp(18px,2.4vw,28px);display:flex;flex-direction:column;min-width:0}
+.pf h2{font-size:clamp(22px,2.2vw,28px)}
+.pf .tabs{flex-wrap:wrap;overflow:visible;padding-bottom:0}
+.pf .gline{margin-top:auto}
+.pf .steps{margin-bottom:12px}
+.pf .help{margin-top:auto!important;padding-top:var(--s4)}
+.pf #faqList{margin-bottom:var(--s4)}
+.cos h2{text-transform:none;letter-spacing:0}
+.joki,.kom{align-items:center}
+/* jual akun */
+.phd .pt{margin:0 0 4px}
+.jgrid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);align-items:stretch}
+.jl2{display:flex;flex-direction:column;padding:clamp(18px,2.2vw,26px)}
+.jl2 h2,.jr2 h2{font-family:var(--w);font-weight:700;font-size:22px;margin:0 0 var(--s4);max-width:none;display:flex;align-items:center;gap:10px}
+.jl2 h3{font-size:16px;margin:0 0 var(--s3)}
+.jl2 .flw{flex:1}
+.jl2 .sdv{height:1px;background:var(--line);margin:var(--s5) 0 var(--s4)}
+.jr2{padding:clamp(18px,2.2vw,26px);background:rgba(4,12,44,.7)}
+@media(max-width:900px){.jgrid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.gx-ck.two{grid-template-columns:minmax(0,1fr)}}
+/* beli akun: paginasi + garansi */
+.pgn{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap}
+.pgn button{min-width:42px;height:42px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line2);background:rgba(4,12,44,.7);color:#dbe4ff;font:700 15px var(--u);cursor:pointer}
+.pgn button[aria-current=page]{background:linear-gradient(180deg,var(--pri),var(--pri-b));border-color:transparent;color:#fff}
+.pgn button:disabled{opacity:.4;cursor:default}
+.pgn button:not(:disabled):not([aria-current=page]):hover{border-color:var(--pri)}
+.gx{border-radius:28px;border:1px solid rgba(95,150,255,.35);background:linear-gradient(160deg,#0F3270,#0A2352 70%);padding:clamp(18px,2.4vw,30px);display:grid;gap:var(--s5)}
+.gx-top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:var(--s5);align-items:center}
+.gx h2{font-size:clamp(24px,2.6vw,34px);margin:0 0 var(--s2);max-width:none}
+.gx h2 span{color:var(--yel)}
+.gx-tx>p{margin:0 0 var(--s4);color:#c9d6f7;max-width:56ch}
+.gx-tx .gx-ck{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:var(--s5)}
+.gx-ac{display:flex;gap:var(--s2);flex-wrap:wrap}
+.gx-st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3)}
+.gx-st div{border-radius:18px;border:1.5px solid rgba(254,229,0,.4);background:rgba(254,229,0,.07);padding:16px 18px;display:grid;gap:2px}
+.gx-st b{font:700 clamp(22px,2.2vw,28px) var(--w);color:var(--yel)}
+.gx-st span{font-size:13.5px;color:#d3def9}
+.gx .flw{padding-top:var(--s5);border-top:1px solid rgba(95,150,255,.3)}
+@media(max-width:900px){.gx-top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.gx-tx .gx-ck{grid-template-columns:minmax(0,1fr)}.gx-st b{font-size:22px}}
+
+/* ===== v27: beranda terbuka (tanpa kotak) + pembayaran ===== */
+.cos{border:0!important;background:none!important;overflow:visible;padding-left:0;padding-right:0}
+.cos h2{margin-top:0}
+/* pembayaran */
+#pg-bayar{--mc:#2B64F4}
+.pyhero{position:relative;border-radius:28px;border:1px solid rgba(95,150,255,.35);padding:clamp(16px,2.4vw,26px);overflow:hidden;background:radial-gradient(70% 140% at 100% 0%,color-mix(in srgb,var(--mc) 40%,transparent),transparent 62%),linear-gradient(160deg,#10206b,#071233 72%)}
+.pyhero.ok{border-color:rgba(43,212,125,.5);background:radial-gradient(70% 140% at 100% 0%,rgba(43,212,125,.32),transparent 62%),linear-gradient(160deg,#0b3a45,#071233 72%)}
+.pyhero.exp{border-color:rgba(240,67,106,.5);background:radial-gradient(70% 140% at 100% 0%,rgba(240,67,106,.3),transparent 62%),linear-gradient(160deg,#3a1038,#071233 72%)}
+.pystp{list-style:none;margin:0 0 var(--s5);padding:0;display:flex;align-items:center}
+.pystp li{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#8e9bc9;min-width:0;white-space:nowrap}
+.pystp li:not(:last-child){flex:1}
+.pystp li:not(:last-child)::after{content:"";flex:1;min-width:14px;height:2px;margin:0 10px;background:rgba(143,180,255,.25);border-radius:2px}
+.pystp li i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:13px;border:2px solid rgba(143,180,255,.35)}
+.pystp li i svg{width:14px;height:14px}
+.pystp li.done{color:#9ff0c4}.pystp li.done i{background:var(--ok);border-color:var(--ok);color:#04210f}.pystp li.done::after{background:var(--ok)}
+.pystp li.cur{color:#fff}.pystp li.cur i{background:var(--yel);border-color:var(--yel);color:#0A0F3A;animation:pyp 1.8s infinite}
+.pystp li.bad{color:#ffb3c4}.pystp li.bad i{background:var(--red);border-color:var(--red);color:#fff}
+@keyframes pyp{0%{box-shadow:0 0 0 0 rgba(254,229,0,.45)}100%{box-shadow:0 0 0 10px rgba(254,229,0,0)}}
+.pyhm{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.pyht{min-width:0}
+.pyht h1{font-family:var(--w);font-weight:700;font-size:clamp(26px,3.2vw,40px);line-height:1.1;margin:0 0 6px;max-width:none}
+.pyht p{margin:0 0 var(--s4);color:#cdd8fa;max-width:46ch}
+.pyamt{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.pyamt small{display:block;color:#aebbe6;font-size:13px}
+.pyamt b{font:700 clamp(30px,3.6vw,44px) var(--w);color:var(--yel);line-height:1.1}
+.pycp{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line2);background:rgba(4,12,44,.6);color:#dbe4ff;font:700 13px var(--u);cursor:pointer}
+.pycp svg{width:15px;height:15px}.pycp:hover{border-color:var(--yel);color:var(--yel)}
+.pyring{position:relative;flex:none;width:clamp(112px,13vw,150px);aspect-ratio:1}
+.pyring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.pyring circle{fill:none;stroke-width:9}
+.pyring .bg{stroke:rgba(143,180,255,.2)}
+.pyring .fg{stroke:var(--yel);stroke-linecap:round;transition:stroke-dashoffset 1s linear,stroke .3s}
+.pyring.lo .fg{stroke:var(--red)}
+.pyring>div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.pyring b{font:700 clamp(22px,2.4vw,30px) var(--w);font-variant-numeric:tabular-nums}
+.pyring small{font-size:12px;color:#aebbe6}
+.pyring.lo b{color:#ff9bb3}
+.pyok{flex:none;width:clamp(84px,10vw,110px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--ok);color:#04210f;box-shadow:0 0 0 10px rgba(43,212,125,.18);animation:pyin .5s cubic-bezier(.2,1.4,.4,1)}
+.pyok.bad{background:var(--red);color:#fff;box-shadow:0 0 0 10px rgba(240,67,106,.18)}
+.pyok svg{width:50%;height:50%}
+@keyframes pyin{from{transform:scale(.4);opacity:0}}
+.pycols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:var(--gap);align-items:start}
+.pymain{display:grid;gap:var(--gap);min-width:0}
+.pycard2{border-radius:24px;border:1px solid var(--line2);background:rgba(7,18,51,.85);padding:clamp(16px,2vw,22px);display:grid;gap:var(--s4);min-width:0}
+.pymh{display:flex;align-items:center;gap:12px}
+.pymh .lg,.pyapp .lg{flex:none;width:48px;height:40px;border-radius:12px;display:grid;place-items:center;font:800 14px var(--u);color:#fff}
+.pymh b{display:block;font-size:17px}.pymh small{color:var(--mute)}
+.pylive{margin-left:auto;display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:#ffe97a;background:rgba(254,229,0,.1);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.pylive i{width:8px;height:8px;border-radius:50%;background:var(--yel);animation:pyl 1.4s infinite}
+@keyframes pyl{50%{opacity:.25}}
+.pyqr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.qrbox{position:relative;width:min(230px,56vw);padding:16px;border-radius:20px;background:#fff;overflow:hidden}
+.qrbox .qr{position:relative}.qrbox .qr svg{display:block;width:100%;height:auto}
+.qrbox .qr em{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-12deg);background:rgba(240,67,106,.94);color:#fff;font:800 13px var(--f);padding:4px 12px;border-radius:8px;font-style:normal;letter-spacing:.08em}
+.qrbox .cn{position:absolute;width:22px;height:22px;border:0 solid var(--pri)}
+.qrbox .cn.a{left:6px;top:6px;border-width:3px 0 0 3px;border-top-left-radius:8px}
+.qrbox .cn.b{right:6px;top:6px;border-width:3px 3px 0 0;border-top-right-radius:8px}
+.qrbox .cn.c{left:6px;bottom:6px;border-width:0 0 3px 3px;border-bottom-left-radius:8px}
+.qrbox .cn.d{right:6px;bottom:6px;border-width:0 3px 3px 0;border-bottom-right-radius:8px}
+.qrbox .scan{position:absolute;left:12px;right:12px;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--pri),transparent);box-shadow:0 0 14px var(--pri);animation:pysc 2.6s ease-in-out infinite;top:16px}
+@keyframes pysc{0%,100%{top:16px}50%{top:calc(100% - 19px)}}
+.qrside b{font-size:17px}.qrside p{color:var(--mute);margin:4px 0 12px;font-size:14px}
+.pychips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:var(--s4)}
+.pychips span{padding:5px 10px;border-radius:999px;background:rgba(76,134,255,.14);border:1px solid rgba(76,134,255,.3);font-size:12.5px;font-weight:700;color:#cfe0ff}
+.pyapp{display:flex;gap:14px;align-items:center;padding:16px;border-radius:18px;background:rgba(4,12,44,.6);border:1px dashed var(--line2)}
+.pyapp b{font-size:17px}.pyapp p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.pyva{border-radius:18px;background:rgba(4,12,44,.6);border:1px dashed rgba(254,229,0,.45);padding:16px 18px;display:grid;gap:10px}
+.pyva small{color:#aebbe6;font-weight:700}
+.pyva .vn{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pyva .vn b{font:700 clamp(22px,3vw,32px) var(--w);letter-spacing:.06em;word-break:break-all}
+.pyva .vm{display:flex;gap:28px;flex-wrap:wrap;font-size:13px;color:#aebbe6}.pyva .vm b{display:block;color:#fff;font-size:15px;margin-top:2px}
+.pycta{min-height:54px;font-size:17px;width:100%}
+.pyghost{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pydemo{margin:0;font-size:12px;color:var(--tx-lo);text-align:center}
+.pyhow h3{font-size:17px;margin:0}
+.pyhow .pych{margin:0}
+.pyhow .flw.v li{padding-bottom:12px;align-items:center;grid-template-columns:32px minmax(0,1fr)}
+.pyhow .flw .nn{width:32px;height:32px;border-radius:10px;font-size:15px}
+.pyhow .flw b{margin:0!important;font-weight:600;font-size:15px}
+.pyhow .flw.v li:not(:last-child)::after{left:15px;top:36px}
+.pyrc{position:sticky;top:140px;display:grid;gap:var(--s3);min-width:0}
+.rcp{position:relative;border-radius:20px;background:linear-gradient(180deg,#0f2158,#0a1744);border:1px solid rgba(95,150,255,.35);overflow:hidden}
+.tkh{padding:16px 18px 10px;display:grid;gap:6px}
+.tkt{justify-self:start;font-size:12px;font-weight:800;padding:3px 10px;border-radius:8px;background:var(--yel);color:#0A0F3A}
+.tkh b{font-size:17px;line-height:1.3}
+.tkb{padding:0 18px 14px}
+.rcp .pyrow{display:flex;justify-content:space-between;gap:14px;padding:7px 0;font-size:14px;border:0;border-bottom:1px dashed rgba(143,180,255,.18);margin:0}
+.rcp .pyrow span{color:#9fb0e0;flex:none}.rcp .pyrow b{text-align:right;word-break:break-word}
+.tks{margin:12px 0 2px;font-size:12.5px;font-weight:800;color:var(--yel)}
+.tkc{position:relative;height:0;border-top:2px dashed rgba(143,180,255,.35)}
+.tkc::before,.tkc::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--sky)}
+.tkc::before{left:-11px}.tkc::after{right:-11px}
+.tkt2{display:flex;justify-content:space-between;align-items:center;padding:14px 18px 16px}
+.tkt2 b{font:700 26px var(--w);color:var(--yel)}
+.pyc2{display:inline-grid;width:28px;height:28px;vertical-align:middle;margin-left:6px}
+.pytr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:12px;color:#aebbe6}
+.pytr span{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:10px 6px;border-radius:14px;background:rgba(7,18,51,.7);border:1px solid var(--line)}
+.pytr svg{width:18px;height:18px;color:var(--yel)}
+.pydone{text-align:center;justify-items:center;position:relative;overflow:hidden;padding-top:30px}
+.pydone h2{font:700 clamp(22px,2.6vw,30px) var(--w);margin:0;max-width:none}
+.pydone p{margin:0;color:#c9d3f5;max-width:50ch}
+.pydone .flw{width:100%;text-align:left;margin-top:var(--s3)}
+.pyact{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.pyburst{position:absolute;left:50%;top:44px;width:0;height:0;pointer-events:none}
+.pyburst i{position:absolute;width:8px;height:8px;margin:-4px;border-radius:50%;background:var(--c);animation:pybst 1.2s ease-out both}
+@keyframes pybst{from{opacity:1;transform:rotate(var(--a)) translateX(0)}to{opacity:0;transform:rotate(var(--a)) translateX(var(--d))}}
+@media(max-width:900px){.pycols{grid-template-columns:minmax(0,1fr)}.pyrc{position:static}}
+@media(max-width:560px){
+ .pystp li span{display:none}.pystp li.cur span{display:inline}
+ .pyqr{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+ .pychips{justify-content:center}
+ .pyghost{grid-template-columns:minmax(0,1fr)}
+ .pyring{width:104px}
+ .pylive{display:none}
+}
+@media(prefers-reduced-motion:reduce){.scan,.pyburst i,.pylive i,.pystp li.cur i{animation:none}}
+.pyhow .flw.v li{align-items:flex-start!important}.pyhow .flw b{line-height:32px}
+
+/* ===== v28: beranda bawah, versi kreatif ===== */
+#panduan .pf{display:block!important}
+#panduan .pf>div:first-child{text-align:center;display:flex;flex-direction:column;align-items:center;background:none!important;border:0!important;padding:0!important}
+#panduan .pf>div:first-child h2{font-size:clamp(26px,3.2vw,40px)}
+#panduan .pf>div:first-child .lead{display:block!important;max-width:56ch;margin:6px auto 14px!important}
+#panduan .pf .tabs{justify-content:center}
+#gSteps{position:relative;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)!important;width:100%;margin:26px 0 14px!important;padding-top:6px}
+#gSteps::before{content:"";position:absolute;left:12.5%;right:12.5%;top:30px;height:2px;background:repeating-linear-gradient(90deg,rgba(143,180,255,.6) 0 7px,transparent 7px 14px)}
+#gSteps li{position:relative;flex-direction:column;justify-content:flex-start;gap:12px;text-align:center;background:none!important;border:0!important;border-radius:0!important;padding:0 8px!important;font-size:15.5px;line-height:1.45;align-items:center}
+#gSteps li::after{display:none!important}
+#gSteps li::before{width:48px;height:48px;border-radius:16px;font:700 21px var(--w);background:linear-gradient(180deg,var(--yel),#e3c400);color:#0A0F3A;box-shadow:0 4px 0 var(--yel-lo,#b59f00),0 0 0 6px var(--sky),0 0 26px rgba(254,229,0,.3);position:relative;z-index:1}
+#panduan .gline{width:min(100%,640px);justify-content:center;text-align:left;background:rgba(43,212,125,.07)!important;border:1px solid rgba(43,212,125,.35)!important;border-radius:var(--r2)!important;padding:12px 14px!important;margin:6px auto 0!important}
+#faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);grid-template-areas:"h l" "k l" "x l";grid-template-rows:auto auto 1fr;column-gap:clamp(24px,4vw,56px);margin-top:clamp(40px,5vw,64px);align-items:start}
+#faq h2{grid-area:h;margin:0 0 8px;font-size:clamp(26px,3.2vw,40px)}
+#faq::before{content:"Belum ketemu jawabannya? Tanya langsung, kami balas cepat dan tanpa perlu login.";grid-area:k;color:var(--mute);max-width:34ch;line-height:1.55;margin-bottom:var(--s5)}
+#faq #faqList{grid-area:l;margin-top:0!important}
+#faq .help{grid-area:x;margin-top:0!important;padding-top:0}
+@media(max-width:900px){
+ #gSteps{grid-template-columns:minmax(0,1fr)!important;gap:18px!important;max-width:420px;margin-inline:auto!important}
+ #gSteps::before{left:23px;right:auto;top:30px;bottom:30px;width:2px;height:auto;background:repeating-linear-gradient(180deg,rgba(143,180,255,.6) 0 7px,transparent 7px 14px)}
+ #gSteps li{flex-direction:row;text-align:left;padding:0!important;gap:16px}
+ #faq{display:block}
+ #faq::before{display:none}
+ #faq #faqList{margin-top:var(--s4)!important}
+ #faq .help{margin-top:var(--s4)!important}
+}
+/* angka: orbit */
+#angka .cos{padding:clamp(30px,4vw,56px) 0 12px}
+#angka .cos::before,#angka .cos::after{content:"";position:absolute;left:50%;top:62%;border-radius:50%;pointer-events:none}
+#angka .cos::before{width:min(1040px,100%);aspect-ratio:3.2/1;transform:translate(-50%,-50%) rotate(-3deg);border:1px solid rgba(110,160,255,.3);box-shadow:inset 0 0 80px rgba(47,107,255,.12)}
+#angka .cos::after{width:min(780px,80%);aspect-ratio:3.2/1;transform:translate(-50%,-50%) rotate(3deg);border:1px dashed rgba(254,229,0,.28)}
+#angka .cos>*{position:relative;z-index:1}
+#angka .cos h2{font-size:clamp(28px,3.8vw,48px);text-transform:none}
+#angka .cst{margin-top:34px}
+#angka .node b{font-size:clamp(24px,3.1vw,44px)}
+#angka .node+.node::before{content:"";position:absolute;left:-6px;top:34%;height:42%;width:1px;background:linear-gradient(180deg,transparent,rgba(143,180,255,.4),transparent)}
+@media(max-width:700px){#angka .cos::before,#angka .cos::after{display:none}#angka .node+.node::before{display:none}}
+#panduan .pf>#faq{background:none!important;border:0!important;border-radius:0!important;padding:0!important;display:grid}
+@media(max-width:900px){#panduan .pf>#faq{display:block}}
+
+/* ===== v29: komunitas terbuka + napas antar bagian bawah ===== */
+#komunitas .kom{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;position:relative;gap:clamp(28px,5vw,72px)}
+#komunitas .kom::before{content:"";position:absolute;left:-4%;top:-12%;width:50%;height:124%;background:radial-gradient(closest-side,rgba(139,92,246,.26),transparent);pointer-events:none}
+#komunitas .kom>*{position:relative}
+#komunitas .kom h2{font-size:clamp(26px,3.2vw,40px)}
+#panduan,#angka{margin-top:clamp(28px,4.5vw,56px)!important}
+#panduan{padding-top:0}
+
+/* ===== v30: joki (kalkulator + paket + 3 langkah) ===== */
+.jtiles{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.jst{list-style:none;margin:var(--gap) auto 0;padding:0;display:flex;align-items:center;max-width:680px;width:100%}
+.jst li{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;font-weight:800;color:#8e9bc9;position:relative;flex:1}
+.jst li:not(:last-child)::after{content:"";position:absolute;left:calc(50% + 24px);right:calc(-50% + 24px);top:17px;height:2px;background:rgba(143,180,255,.25)}
+.jst li.done:not(:last-child)::after{background:var(--ok)}
+.jst li i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;border:2px solid rgba(143,180,255,.35);background:var(--sky);position:relative;z-index:1}
+.jst li.cur{color:#fff}.jst li.cur i{background:var(--yel);border-color:var(--yel);color:#0A0F3A;box-shadow:0 0 0 6px rgba(254,229,0,.16)}
+.jst li.done{color:#9ff0c4}.jst li.done i{background:var(--ok);border-color:var(--ok);color:#04210f}
+.jlay{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:var(--gap);align-items:start}
+.jmain{min-width:0;display:grid;gap:var(--gap)}
+.jpane{display:grid;gap:var(--gap)}.jpane[hidden]{display:none}
+.jside{display:grid;gap:var(--gap);min-width:0}
+.jlay .box+.box{margin-top:0}
+.jrate{padding:18px;text-align:center;display:grid;gap:4px;justify-items:center}
+.jrt{display:flex;align-items:center;gap:12px}.jrt b{font:700 38px var(--w);color:var(--yel)}.jrt i{color:#FFC93C;letter-spacing:2px;font-style:normal;font-size:17px}
+.jrate span{color:var(--mute);font-size:14px}
+.jcalc{margin-top:var(--s4)}.jcalc.off{opacity:.4;filter:grayscale(.4)}
+.jrr{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center}
+.jarr{width:30px;color:var(--pri)}.jarr svg{width:100%;height:auto}
+.jrk{display:grid;justify-items:center;gap:8px;text-align:center;min-width:0}
+.jrl{font-size:12.5px;font-weight:800;letter-spacing:.06em;color:#aebbe6;text-transform:uppercase}
+.jcar{display:flex;align-items:center;gap:6px;width:100%;justify-content:center}
+.jarw,.jstp button{flex:none;width:34px;height:40px;border-radius:12px;border:1px solid var(--line2);background:rgba(4,12,44,.8);color:#fff;font-size:20px;cursor:pointer;display:grid;place-items:center;line-height:1}
+.jarw:hover,.jstp button:hover{border-color:var(--yel);color:var(--yel)}
+.jmd{display:flex;align-items:center;justify-content:center;gap:2px;min-width:0}
+.jmd .sm{width:34px;opacity:.35}.jmd .bg{width:76px;filter:drop-shadow(0 0 14px rgba(120,170,255,.35))}
+.jmd svg{display:block;width:100%;height:auto}
+.jn{font:700 17px var(--w)}
+.jstp{display:flex;align-items:center;gap:8px}.jstp button{width:34px;height:34px;font-size:12px}
+.jstp output{min-width:46px;text-align:center;font:700 20px var(--w)}.jstp output i{color:#FFC93C;font-style:normal;font-size:15px}
+.jprice{margin-top:var(--s4);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:16px;background:rgba(4,12,44,.7);border:1px dashed rgba(254,229,0,.4)}
+.jprice span{color:#c9d3f5;font-weight:700}.jprice b{font:700 24px var(--w);color:var(--yel)}.jprice .e{color:#ff9bb3}
+.jsec h4{margin:0 0 var(--s3);font:700 18px var(--w)}
+.jsec{margin-top:0}
+.jcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.jpk{display:grid;gap:6px;align-content:start;text-align:left;border:1px solid var(--line2);border-radius:16px;background:rgba(4,12,44,.72);padding:14px;color:#fff;font:inherit;cursor:pointer;min-height:156px;transition:border-color .15s}
+.jpk:hover{border-color:rgba(254,229,0,.5)}
+.jpk[aria-pressed=true]{border-color:var(--yel);box-shadow:0 0 0 3px rgba(254,229,0,.14)}
+.jpk .jm,.jt2 .jm{width:38px;display:block}.jpk .jm svg,.jt2 .jm svg{display:block;width:100%;height:auto}
+.jpk b{font-size:14.5px;line-height:1.35}.jpk small{color:var(--mute);font-size:12.5px}
+.jpk strong{font:700 19px var(--w);color:var(--yel);margin-top:auto}
+.jpk .jpb{justify-self:start;font-size:12.5px;font-weight:800;padding:4px 12px;border-radius:999px;background:rgba(76,134,255,.18);color:#cfe0ff}
+.jpk[aria-pressed=true] .jpb{background:var(--yel);color:#0A0F3A}
+.jpk.off{opacity:.5;cursor:default;min-height:0}.jpk.off em{font-style:normal;color:#6fb2ff;font-weight:700;font-size:13px}
+.jqty{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:var(--s4);flex-wrap:wrap}
+.jtl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.jt2{display:grid;justify-items:center;gap:3px;text-align:center;padding:10px 6px;border-radius:14px;border:1px solid var(--line);background:rgba(4,12,44,.6)}
+.jt2 b{font-size:12.5px;line-height:1.25}.jt2 em{font-style:normal;font-weight:800;color:#6fd0ff;font-size:13px}.jt2 small{font-size:11px;color:var(--tx-lo)}
+#jkPT{margin-bottom:var(--s3)}#jkPT button{flex:1}
+.jprl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.jprl li{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(4,12,44,.6);font-size:14px}
+.jprl b{color:var(--yel);white-space:nowrap}
+.jside .jrule{list-style:none;margin:var(--s3) 0 0;padding:0;display:grid;gap:6px;font-size:13.5px;color:#c0cbee}
+.jside .jrule li{display:flex;gap:8px;align-items:center}.jside .jrule svg{width:16px;height:16px;color:var(--ok);flex:none}
+.jbar{position:sticky;bottom:14px;z-index:30;display:flex;align-items:center;gap:10px;padding:10px 12px 10px 18px;border-radius:20px;border:1px solid rgba(95,150,255,.5);background:rgba(4,12,44,.94);backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.jbt{margin-right:auto}.jbt small{display:block;color:var(--mute);font-size:12.5px}.jbt b{font:700 22px var(--w);color:var(--yel)}
+.jbar .btn:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:1180px){.jtiles{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:1023px){.jlay{grid-template-columns:minmax(0,1fr)}.jbar{bottom:148px}.jcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.jrr{grid-template-columns:minmax(0,1fr)}.jarr{transform:rotate(90deg);justify-self:center}.jmd .bg{width:64px}.jtl{grid-template-columns:repeat(2,minmax(0,1fr))}.jst li span{font-size:12px}}
+.jpk{display:flex!important;flex-direction:column;align-items:flex-start;gap:6px}.jpk strong{margin-top:auto!important;padding-top:6px}.jsec{padding-top:8px}
+
+.jco{position:sticky;top:146px;align-self:start}
+@media(min-width:1024px) and (max-height:1100px){.jco{position:static}}
+.jh4{margin:16px 0 8px;font:700 16px var(--w)}
+.jco .cta{margin-top:12px;width:100%;min-height:54px}
+.jco .cta:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:1023px){.jco{position:static;max-height:none}}
+
+.jlay{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.jlay .sum{position:sticky;top:146px;align-self:start}
+.jtl{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.jprl{grid-template-columns:repeat(2,minmax(0,1fr))}
+#jkPT{max-width:320px}
+@media(max-width:1023px){.jlay .sum{position:static}.jtl{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:560px){.jprl{grid-template-columns:minmax(0,1fr)}.jtl{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
+@media(max-width:1023px){.jlay{grid-template-columns:minmax(0,1fr)!important}.jlay .sum{position:static}}
+@media(max-width:700px){
+ #jkHero{padding:16px 18px}
+ #jkHero .jkbig{display:none}
+ #jkHero h1.pt{font-size:26px;line-height:1.15;margin:0}
+ #jkHero .psub{font-size:14px;margin:6px 0 10px;max-width:none}
+ #jkHero .stars5{margin-top:8px}#jkHero .stars5 b{font-size:24px}#jkHero .stars5 i{font-size:15px}#jkHero .stars5 span{font-size:13px}
+ .bh{padding:12px 14px}.bh h3{font-size:18px}.bh p{font-size:13px}.bb{padding:14px}
+}
+@media(max-width:700px){.joki .lead{display:none!important}.joki{padding:16px}.joki h2{font-size:24px}}
+@media(max-width:900px){.quick{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.quick .q,.quick .q>*{min-width:0}.quick .q span{overflow-wrap:anywhere;white-space:normal}
+@media(max-width:700px){#jkHero .psub{display:none}#jkHero .stars5 span{display:none}#jkHero h1.pt{font-size:25px}#jkHero .stars5{margin-top:10px}}
 </style>
 </head>
 <body>
@@ -2488,7 +2829,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
  <div class="wrap">
   <div class="joki">
    <div class="jl">
-    <span class="ey2"><i></i>Joki Mobile Legends</span>
     <h2>Hitung harga joki <span>dalam 5 detik.</span></h2>
     <p class="lead">Pilih rank sekarang dan target, harga langsung muncul. Pengerjaan mulai setelah order masuk, progres bisa dipantau lewat CS Joki.</p>
     <div class="jchips">
@@ -2507,19 +2847,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
     <div class="est"><span class="small">Estimasi harga</span><b class="big" id="jPrice">Rp0</b><span id="jInfo" class="small"></span></div>
     <a class="btn btn-y jgo" href="#joki-rank"><svg class="ico"><use href="#i-head"/></svg>Order joki<svg class="ico"><use href="#i-arrow"/></svg></a>
    </div>
-  </div>
- </div>
-</section>
-
-<!-- 6b. DIPERCAYA GAMER: rasi bintang -->
-<section class="band lazy" id="angka">
- <div class="wrap">
-  <div class="cos">
-   <span class="ey"><i></i>Rapspoint dalam angka</span>
-   <h2>Dipercaya gamer se-Indonesia</h2>
-   <p>Angkanya bergerak sendiri setiap ada member baru dan transaksi yang sukses.</p>
-   <div class="cst" id="cst"><svg class="ln" aria-hidden="true"><path id="cpath" fill="none" stroke="rgba(143,180,255,.45)" stroke-width="1.5" stroke-dasharray="4 7"/></svg></div>
-   <div class="cnote"><i></i>Live · simulasi demo, akan memakai data asli setelah tersambung database</div>
   </div>
  </div>
 </section>
@@ -2565,6 +2892,19 @@ dialog.psm[open]{animation:pop .24s ease-out}
   </div>
  </div>
 </section>
+
+<!-- 6b. DIPERCAYA GAMER: rasi bintang -->
+<section class="band lazy" id="angka">
+ <div class="wrap">
+  <div class="cos">
+   <h2>Dipercaya gamer se-Indonesia</h2>
+   <p>Angkanya bergerak sendiri setiap ada member baru dan transaksi yang sukses.</p>
+   <div class="cst" id="cst"><svg class="ln" aria-hidden="true"><path id="cpath" fill="none" stroke="rgba(143,180,255,.45)" stroke-width="1.5" stroke-dasharray="4 7"/></svg></div>
+   <div class="cnote"><i></i>Live · simulasi demo, akan memakai data asli setelah tersambung database</div>
+  </div>
+ </div>
+</section>
+
 </main>
 
 <!-- ================= HALAMAN: TOP UP ================= -->
@@ -2613,7 +2953,7 @@ dialog.psm[open]{animation:pop .24s ease-out}
 <section class="page wrap" id="pg-beli" hidden aria-labelledby="baTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Beli Akun</b></nav>
  <div class="panel bhero">
-  <div><span class="ey2"><i></i>Hub akun</span><h1 class="pt" id="baTitle">Koleksi Akun Games <span>RAPSPOINT</span></h1><p class="psub">Akun Mobile Legends, Free Fire, dan eFootball dengan harga jelas, transaksi aman, dan garansi anti hackback.</p>
+  <div><h1 class="pt" id="baTitle">Koleksi Akun Games <span>RAPSPOINT</span></h1><p class="psub">Akun Mobile Legends, Free Fire, dan eFootball dengan harga jelas, transaksi aman, dan garansi anti hackback.</p>
    <div class="hacts"><a class="btn btn-o" href="#jual-akun"><svg class="ico"><use href="#i-tag"/></svg>Jual akun ke RAPSPOINT</a><a class="btn btn-o" href="#" data-rakit><svg class="ico"><use href="#i-cards"/></svg>Rakit akun ML</a></div></div>
   <div class="gcards" id="baGames"></div>
  </div>
@@ -2624,7 +2964,25 @@ dialog.psm[open]{animation:pop .24s ease-out}
  </div>
  <div class="cnt" id="baCnt" aria-live="polite"></div>
  <div class="gacc" id="baGrid"></div>
- <p class="small" style="margin-top:12px">Akun, harga, dan stok masih data contoh. Kotak warna adalah tempat foto akun 1:1.</p>
+ <nav class="pgn" id="baPg" aria-label="Halaman akun"></nav>
+ <section class="gx" aria-labelledby="gxT">
+  <div class="gx-top">
+   <div class="gx-tx">
+    <h2 id="gxT">Garansi anti hackback <span>seumur hidup</span></h2>
+    <p>Semua akun di RAPSPOINT dilindungi RapsService. Kalau akun bermasalah, kami perbaiki atau ganti dengan akun yang setara.</p>
+    <ul class="gx-ck"><li>Perbaikan atau pergantian gratis</li><li>Garansi berlaku selamanya</li><li>Proses 5–10 menit</li><li>Tanpa biaya tambahan</li></ul>
+    <div class="gx-ac"><a class="btn btn-g" href="#" data-cs><svg class="ico"><use href="#i-chat"/></svg>Hubungi CS RapsService</a><a class="btn btn-o" href="#garansi">Detail garansi<svg class="ico"><use href="#i-arrow"/></svg></a></div>
+   </div>
+   <div class="gx-st"><div><b>Seumur hidup</b><span>Masa garansi</span></div><div><b>Rp0</b><span>Biaya klaim</span></div><div><b>5–10 menit</b><span>Proses pemulihan</span></div><div><b>24 jam</b><span>Verifikasi laporan</span></div></div>
+  </div>
+  <ol class="flw" style="--n:4">
+   <li><span class="nn">1</span><b>Laporkan</b><p>Hubungi CS lewat live chat atau WhatsApp.</p></li>
+   <li><span class="nn">2</span><b>Verifikasi</b><p>CS memeriksa laporanmu dalam 24 jam.</p></li>
+   <li><span class="nn">3</span><b>Recovery</b><p>Kami perbaiki akun atau ganti dengan akun setara.</p></li>
+   <li><span class="nn">4</span><b>Selesai</b><p>Akun bisa dipakai lagi, garansi tetap berlaku.</p></li>
+  </ol>
+ </section>
+ <p class="small">Akun, harga, dan stok masih data contoh. Kotak warna adalah tempat foto akun 1:1.</p>
 </section>
 
 <!-- ================= HALAMAN: DETAIL AKUN ================= -->
@@ -2633,17 +2991,22 @@ dialog.psm[open]{animation:pop .24s ease-out}
 <!-- ================= HALAMAN: JUAL AKUN ================= -->
 <section class="page wrap" id="pg-jual" hidden aria-labelledby="jaTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><a href="#beli-akun">Hub akun</a><span class="sep">›</span><b>Jual Akun</b></nav>
- <div class="panel hero2"><div class="jgrid">
-  <div><span class="ey2"><i></i>Valuasi lewat CS resmi</span><h1 class="pt" id="jaTitle">Jual <span>Akun</span></h1>
-   <p class="psub">Kirim spesifikasi akun ke CS game yang sesuai. Tim menilai kondisi akun, memberi estimasi harga, lalu transfer dilakukan setelah harga disepakati.</p>
-   <div class="jsteps">
-    <div class="js"><span class="nn">1</span><b>Kirim spesifikasi</b><p>Sertakan jumlah skin, hero, rank tertinggi, emblem, dan screenshot profil akun.</p></div>
-    <div class="js"><span class="nn">2</span><b>Valuasi CS</b><p>Tim menilai kondisi akun dan memberikan estimasi harga.</p></div>
-    <div class="js"><span class="nn">3</span><b>Transfer akun</b><p>Setelah harga disepakati, dana dikirim dan akun diserahkan dengan aman.</p></div>
-   </div>
+ <div class="phd"><h1 class="pt" id="jaTitle">Jual <span>Akun</span></h1>
+  <p class="psub">Kirim spesifikasi akun ke CS game yang sesuai. Tim menilai kondisi akun, memberi estimasi harga, lalu transfer dilakukan setelah harga disepakati.</p></div>
+ <div class="jgrid2">
+  <div class="panel jl2">
+   <h2>Cara jual akun</h2>
+   <ol class="flw v" style="--n:3">
+    <li><span class="nn">1</span><b>Kirim spesifikasi</b><p>Sertakan jumlah skin, hero, rank tertinggi, emblem, dan screenshot profil akun.</p></li>
+    <li><span class="nn">2</span><b>Valuasi CS</b><p>Tim menilai kondisi akun dan memberikan estimasi harga.</p></li>
+    <li><span class="nn">3</span><b>Transfer akun</b><p>Setelah harga disepakati, dana dikirim dan akun diserahkan dengan aman.</p></li>
+   </ol>
+   <div class="sdv"></div>
+   <h3>Siapkan sebelum chat CS</h3>
+   <ul class="gx-ck two"><li>Jumlah skin dan hero</li><li>Rank tertinggi</li><li>Emblem dan koleksi</li><li>Screenshot profil</li><li>ID dan server akun</li><li>Kondisi akun terkini</li></ul>
   </div>
-  <div class="panel" style="padding:20px;background:rgba(4,12,44,.7)">
-   <h2 style="font-family:var(--w);font-weight:700;font-size:22px;display:flex;align-items:center;gap:10px;max-width:none"><svg style="width:22px;height:22px;color:var(--yel)"><use href="#i-calc"/></svg>Cek estimasi awal</h2>
+  <div class="panel jr2">
+   <h2><svg style="width:22px;height:22px;color:var(--yel)"><use href="#i-calc"/></svg>Cek estimasi awal</h2>
    <div style="display:grid;gap:14px;margin-top:16px">
     <div><label class="lb2" for="jaG">Game</label><select class="inp" id="jaG"><option value="ML">Mobile Legends</option><option value="FF">Free Fire</option><option value="EF">eFootball</option></select></div>
     <div class="f2"><div><label class="lb2" for="jaS" id="jaSL">Jumlah skin</label><input class="inp" id="jaS" type="number" min="0" max="1000" value="60" inputmode="numeric"></div><div><label class="lb2" for="jaR2" id="jaR2L">Skin langka</label><input class="inp" id="jaR2" type="number" min="0" max="50" value="2" inputmode="numeric"></div></div>
@@ -2652,8 +3015,9 @@ dialog.psm[open]{animation:pop .24s ease-out}
    <div class="est2" aria-live="polite"><small>Perkiraan kasar</small><b id="jaE">Rp 290rb – 380rb</b><span class="hint">Harga final ditentukan CS setelah cek akun.</span></div>
    <button class="btn btn-y cta" id="jaSend"><svg class="ico"><use href="#i-chat"/></svg>Kirim ke CS Jual<svg class="ico"><use href="#i-arrow"/></svg></button>
    <p class="demo">Mau simulasi lebih detail? <a href="#" data-rakit style="color:var(--yel);font-weight:700">Pakai Rakit Akun ML</a></p>
+  
   </div>
- </div></div>
+ </div>
  <div class="sech"><h3>Hubungi CS <span>Jual</span></h3><span class="on-b">ONLINE</span></div>
  <div class="cs3">
   <a class="csc" href="#" data-cs><span class="gi" style="background:linear-gradient(160deg,#2F6BFF,#0E1579)">ML</span><span><b>CS Jual Mobile Legends</b><small>Valuasi gratis, tanpa komitmen</small></span><span class="ar"><svg><use href="#i-arrow"/></svg></span></a>
@@ -2670,17 +3034,17 @@ dialog.psm[open]{animation:pop .24s ease-out}
  <div class="panel hero2" id="jkHero" style="--a1:#2F6BFF;--a2:#8B5CF6">
   <div class="art2" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#i-hex"/></svg></div>
   <div class="jkbig" id="jkBig" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#j-rank"/></svg></div>
-  <span class="ey2"><i></i>Joki Mobile Legends</span>
   <h1 class="pt" id="jkTitle">Push rank tanpa <span>begadang.</span></h1>
-  <p class="psub">Pilih dari 7 jenis joki, lihat harganya langsung, lalu order. Dikerjakan joki pro, progres bisa dipantau, data akun aman.</p>
+  <p class="psub">Pilih dari 6 jenis joki, lihat harganya langsung, lalu order. Dikerjakan joki pro, progres bisa dipantau, data akun aman.</p>
   <div class="stars5"><b>4,95</b><i aria-hidden="true">★★★★★</i><span>Rating dari pembeli Rapspoint</span></div>
  </div>
  <div class="jtiles" id="jkTabs" role="group" aria-label="Jenis joki"></div>
- <div class="split">
-  <div>
+ <div class="jlay">
+  <div class="jmain">
    <div class="panel box"><div class="bh"><span class="n g">1</span><div><h3 id="jkName">Joki Ranked</h3><p id="jkDesc"></p></div></div><div class="bb" id="jkBody"></div></div>
+   <div id="jkLists"></div>
    <div class="panel box"><div class="bh"><span class="n">2</span><div><h3>Data akun</h3><p>Data login tidak diminta di sini. CS Joki menghubungi lewat WhatsApp setelah pembayaran.</p></div></div><div class="bb">
-    <div class="f2"><div><label class="lb2" for="jkId">User ID</label><input class="inp" id="jkId" inputmode="numeric" autocomplete="off" placeholder="Contoh 123456789"><div class="errm" id="jkIdE" hidden></div></div><div><label class="lb2" for="jkZone">Zone</label><input class="inp" id="jkZone" inputmode="numeric" placeholder="Contoh 2001"></div></div>
+    <div class="f2"><div><label class="lb2" for="jkId">User ID</label><input class="inp" id="jkId" inputmode="numeric" autocomplete="off" placeholder="Contoh 123456789"><div class="errm" id="jkIdE" hidden></div></div><div><label class="lb2" for="jkZone">Zone ID <span class="hint">(opsional)</span></label><input class="inp" id="jkZone" inputmode="numeric" autocomplete="off" placeholder="Contoh 2001"></div></div>
     <div class="f3" style="margin-top:14px"><div><label class="lb2" for="jkLog">Login lewat</label><select class="inp" id="jkLog"><option>Moonton</option><option>Google Play</option><option>Facebook</option><option>TikTok</option><option>VK</option></select></div></div>
     <div style="margin-top:14px"><label class="lb2" for="jkNote">Catatan untuk joki <span class="hint">(opsional)</span></label><textarea class="inp" id="jkNote" placeholder="Contoh: hero favorit, jam main yang dihindari"></textarea></div>
    </div></div>
@@ -2689,7 +3053,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
     <div class="f2"><div><label class="lb2" for="jkE">Email</label><input class="inp" id="jkE" type="email" inputmode="email" autocomplete="email" placeholder="nama@email.com"><div class="errm" id="jkEE" hidden></div></div>
      <div><label class="lb2" for="jkW">Nomor telepon (WhatsApp)</label><input class="inp" id="jkW" inputmode="tel" autocomplete="tel" placeholder="Contoh 0812xxxxxxx"><div class="errm" id="jkWE" hidden></div></div></div>
     <div style="margin-top:14px"><label class="lb2" for="jkTg">Username Telegram <span class="hint">(opsional)</span></label><input class="inp" id="jkTg" autocomplete="off" placeholder="@username"><div class="errm" id="jkTgE" hidden></div></div>
-    
    </div></div>
   </div>
   <aside class="panel box sum" aria-label="Ringkasan joki"><div class="bh"><span class="n"><svg><use href="#i-head"/></svg></span><h3>Ringkasan</h3></div><div class="bb">
@@ -2703,35 +3066,28 @@ dialog.psm[open]{animation:pop .24s ease-out}
    <div class="tot"><span>Total</span><b id="jkT">Rp 0</b></div>
    <label class="agree"><input type="checkbox" id="jkA"><span>Saya setuju dengan <a href="#syarat-ketentuan" target="_blank" rel="noopener">Syarat &amp; Ketentuan</a> dan <a href="#kebijakan-privasi" target="_blank" rel="noopener">Kebijakan Privasi</a>.</span></label><div class="errm" id="jkAE" hidden></div>
    <div class="errsum" id="jkES" role="alert" hidden></div>
-   <button class="btn btn-y cta" id="jkBuy" type="button"><svg class="ico"><use href="#i-head"/></svg>Order joki<svg class="ico"><use href="#i-arrow"/></svg></button>
+   <button class="btn btn-y cta" id="jkNext" type="button"><svg class="ico"><use href="#i-head"/></svg>Order joki<svg class="ico"><use href="#i-arrow"/></svg></button>
    <p class="demo">Setelah menekan tombol, kamu langsung masuk ke halaman pembayaran dengan hitung mundur. Demo, belum terhubung ke payment gateway.</p>
    <div class="sum2"><a class="chipb" href="#" data-ai><svg><use href="#i-spark"/></svg>Tanya Raps AI</a><a class="chipb" href="#" data-cs><svg><use href="#i-chat"/></svg>Chat CS Joki</a></div>
   </div></aside>
  </div>
- <div class="sech" id="jkHarga"><h3>Daftar harga <span>joki</span></h3></div>
- <div class="panel box"><div class="bh"><span class="n">★</span><div><h3>Joki rank per bintang</h3><p>Harga naik rank dihitung per bintang. Pilih jenis untuk melihat tarifnya.</p></div></div><div class="bb">
-  <div class="jpt"><div class="seg" id="jkPT" role="group" aria-label="Jenis tarif"></div><span class="hint" id="jkPN"></span></div>
-  <div class="tw2"><table class="tbl" id="jkPR"></table></div>
- </div></div>
- <div class="panel box"><div class="bh"><span class="n">+</span><div><h3>Layanan lainnya</h3><p>Harga tetap per satuan. Tekan Pilih untuk mengisi di kalkulator.</p></div></div><div class="bb">
-  <div class="tw2"><table class="tbl" id="jkPQ"></table></div>
-  <p class="small" style="margin:var(--s3) 0 0">Layanan Express menambah 30% dan dikerjakan lebih dulu. Harga contoh untuk demo, tarif live mengikuti sistem RAPSPOINT.</p>
- </div></div>
+ <div class="sech" id="jkHarga"><h3 id="jkPLT">Daftar harga <span>joki</span></h3></div>
+ <div class="panel box"><div class="bh"><span class="n">★</span><div><h3>Tarif lengkap</h3><p id="jkPN">Harga per bintang atau per paket. Ganti jenis joki di atas untuk melihat tarifnya.</p></div></div><div class="bb"><div class="seg" id="jkPT" role="group" aria-label="Jenis tarif" hidden></div><div id="jkPL"></div></div></div>
  <div class="sech" id="jkCara"><h3>Cara <span>mengajukan joki</span></h3></div>
- <div class="jsteps s4">
-  <div class="js"><span class="nn">1</span><b>Pilih layanan dan harga</b><p>Pilih jenis joki, atur rank atau jumlahnya. Harga langsung muncul di ringkasan.</p></div>
-  <div class="js"><span class="nn">2</span><b>Isi data akun</b><p>Masukkan User ID dan Zone. Data login tidak diminta di form, CS Joki yang menghubungi.</p></div>
-  <div class="js"><span class="nn">3</span><b>Bayar dan konfirmasi</b><p>Pilih metode bayar dan selesaikan sebelum hitung mundur 30 menit habis.</p></div>
-  <div class="js"><span class="nn">4</span><b>Pantau progres</b><p>Tim joki mulai mengerjakan. Tanya progres ke CS Joki sampai target tercapai.</p></div>
+ <div class="panel tlp">
+  <ol class="flw" style="--n:4">
+   <li><span class="nn">1</span><b>Pilih layanan dan harga</b><p>Pilih jenis joki, atur rank atau pilih paket. Harga langsung muncul di ringkasan.</p></li>
+   <li><span class="nn">2</span><b>Isi data akun</b><p>Masukkan User ID dan Zone. Data login tidak diminta di form, CS Joki yang menghubungi.</p></li>
+   <li><span class="nn">3</span><b>Bayar dan konfirmasi</b><p>Pilih metode bayar dan selesaikan sebelum hitung mundur 30 menit habis.</p></li>
+   <li><span class="nn">4</span><b>Pantau progres</b><p>Tim joki mulai mengerjakan. Tanya progres ke CS Joki sampai target tercapai.</p></li>
+  </ol>
+  <div class="tlf"><ul class="jrule"><li><svg><use href="#i-check"/></svg>Jangan login ke akun selama proses joki</li><li><svg><use href="#i-check"/></svg>Jangan ganti password sebelum selesai</li><li><svg><use href="#i-check"/></svg>Hanya hubungi CS resmi Rapspoint</li></ul><a class="btn btn-y" href="#jkTabs" id="jkTop">Mulai order joki</a></div>
  </div>
- <ul class="jrule"><li><svg><use href="#i-check"/></svg>Jangan login ke akun selama proses joki</li><li><svg><use href="#i-check"/></svg>Jangan ganti password sebelum selesai</li><li><svg><use href="#i-check"/></svg>Hanya hubungi CS resmi Rapspoint</li></ul>
- <a class="btn btn-y" href="#jkTabs" id="jkTop" style="width:max-content">Mulai order joki</a>
 </section>
 
 <!-- ================= HALAMAN: LACAK TRANSAKSI ================= -->
 <section class="page wrap" id="pg-lacak" hidden aria-labelledby="lkTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Lacak transaksi</b></nav>
- <span class="ey2"><i></i>Status pesanan</span>
  <h1 class="pt" id="lkTitle">Lacak <span>transaksi</span></h1>
  <p class="psub">Cek status top up, joki, dan akun pakai nomor invoice, nomor WhatsApp, atau email saat memesan.</p>
  <div class="lkg">
@@ -2756,7 +3112,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Event</b></nav>
  <div class="panel hero2 pink" style="--a1:#F0436A;--a2:#8B5CF6">
   <div class="art2" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#ff6b8b"><use href="#i-fire"/></svg></div>
-  <span class="ey2" style="border-color:rgba(240,67,106,.6)"><i></i>Kampanye</span>
   <h1 class="pt" id="fsTitle">Flash Sale <span>Gempar</span></h1>
   <p class="psub" style="color:#ffd1dc">Akun diskon dan reward hologram. Selalu on point.</p>
   <div class="cdbox" aria-label="Sisa waktu"><small>BERAKHIR</small><span id="fsH">00</span><i>:</i><span id="fsM">00</span><i>:</i><span id="fsS">00</span></div>
@@ -2789,7 +3144,7 @@ dialog.psm[open]{animation:pop .24s ease-out}
 <!-- ================= TOP UP: DAFTAR GAME ================= -->
 <section class="page wrap" id="pg-tu-list" hidden aria-labelledby="tlTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Top Up</b></nav>
- <div class="lhead"><div><span class="ey2"><i></i>Top Up</span><h1 class="pt" id="tlTitle">Pilih game, <span>diamond langsung masuk.</span></h1><p class="psub">Tanpa login. Masukkan ID, pilih nominal, bayar. Pesananmu bisa dilacak dengan nomor invoice.</p></div>
+ <div class="lhead"><div><h1 class="pt" id="tlTitle">Pilih game, <span>diamond langsung masuk.</span></h1><p class="psub">Tanpa login. Masukkan ID, pilih nominal, bayar. Pesananmu bisa dilacak dengan nomor invoice.</p></div>
   <div class="pills" style="margin:0"><span class="pill2"><svg><use href="#i-bolt"/></svg>Proses instan</span><span class="pill2"><svg><use href="#i-shield"/></svg>Aman</span><span class="pill2"><svg><use href="#i-clock"/></svg>24 jam</span></div></div>
  <div class="lfind"><label class="srch"><svg><use href="#i-search"/></svg><input class="inp" id="tlQ" type="search" placeholder="Cari game…" aria-label="Cari game" autocomplete="off"></label><div class="chips2" id="tlC" role="group" aria-label="Kategori"></div></div>
  <div class="pstrs" id="tlGrid"></div>
@@ -2799,7 +3154,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
 <!-- ================= ARTIKEL ================= -->
 <section class="page wrap" id="pg-arts" hidden aria-labelledby="arsTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Artikel</b></nav>
- <span class="ey2"><i></i>Artikel &amp; Berita</span>
  <h1 class="pt" id="arsTitle">Tips game, panduan top up, dan <span>cara aman transaksi</span></h1>
  <p class="psub">Ditulis tim Rapspoint. Praktis, singkat, dan bisa langsung dipakai.</p>
  <div class="seg2" id="arsC" role="group" aria-label="Kategori artikel"></div>
@@ -2812,7 +3166,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
 <section class="page wrap" id="pg-lb" hidden aria-labelledby="lbTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Leaderboard</b></nav>
  <div class="panel hero2 lbh">
-  <span class="ey2"><i></i>Leaderboard</span>
   <h1 class="pt" id="lbTitle">Para jawara <span>Rapspoint</span></h1>
   <p class="psub">Pemain dengan transaksi terbanyak. Nama disamarkan demi privasi, tanpa login.</p>
   <div class="tgs">
@@ -2839,7 +3192,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Cek Sosmed</b></nav>
  <div class="panel hero2" style="--a1:#2BD47D;--a2:#2F6BFF">
   <div class="art2" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#i-hex"/></svg></div>
-  <span class="ey2"><i></i>Anti penipuan</span>
   <h1 class="pt" id="smTitle">Pastikan kamu bicara dengan <span>Rapspoint asli.</span></h1>
   <p class="psub">Tempel akun, nomor, atau link yang menghubungimu. Kami cocokkan dengan daftar kanal resmi.</p>
  </div>
@@ -2859,7 +3211,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
  <div class="kcg">
   <div class="kcl">
    <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><a href="#bantuan">Bantuan</a><span class="sep">›</span><b>Kalkulator Winrate</b></nav>
-   <span class="ey2"><i></i>Sistem intelijen pertandingan</span>
    <h1 class="pt" id="wrTitle">Naikkan win rate. <span>Taklukkan target.</span></h1>
    <p class="psub">Hitung jumlah kemenangan beruntun yang kamu perlukan untuk mencapai target win rate Mobile Legends secara instan.</p>
    <div class="kchips"><span><svg><use href="#i-check"/></svg>Akurat</span><span><svg><use href="#i-bolt"/></svg>Instan</span><span><svg><use href="#i-gift"/></svg>Gratis</span></div>
@@ -2885,7 +3236,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
  <div class="kcg">
   <div class="kcl">
    <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><a href="#bantuan">Bantuan</a><span class="sep">›</span><b>Kalkulator Magicwheel</b></nav>
-   <span class="ey2"><i></i>Protokol skin legend</span>
    <h1 class="pt" id="mwTitle">Putar takdirmu. <span>Raih skin Legend.</span></h1>
    <p class="psub">Hitung estimasi Diamond yang kamu butuhkan untuk menuntaskan Magic Wheel dan membuka hadiah Legend impianmu.</p>
    <div class="kstats"><div><small>Target poin</small><b>200</b></div><div><small>Diamond / 5 poin</small><b>270</b></div><div><small>Diamond / 1 poin</small><b>60</b></div></div>
@@ -2909,7 +3259,7 @@ dialog.psm[open]{animation:pop .24s ease-out}
 <!-- ================= DAFTAR HARGA ================= -->
 <section class="page wrap" id="pg-hrg" hidden aria-labelledby="hgTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Daftar Harga</b></nav>
- <span class="ey2"><i></i>Harga</span><h1 class="pt" id="hgTitle">Daftar harga <span>top up</span></h1><p class="psub">Harga normal dan reseller. Harga di halaman ini contoh, cek harga final saat checkout.</p>
+ <h1 class="pt" id="hgTitle">Daftar harga <span>top up</span></h1><p class="psub">Harga normal dan reseller. Harga di halaman ini contoh, cek harga final saat checkout.</p>
  <div class="gsw" id="hgG" role="group" aria-label="Pilih game"></div>
  <div class="panel" style="margin-top:16px;overflow:hidden"><table class="tbl"><thead><tr><th>Produk</th><th>Normal</th><th>Reseller</th><th></th></tr></thead><tbody id="hgB"></tbody></table></div>
  <p class="demo">Harga reseller berlaku untuk akun reseller terdaftar. Hubungi CS untuk daftar.</p>
@@ -2921,7 +3271,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Redeem</b></nav>
  <div class="rdgrid">
   <div class="rdl">
-   <span class="ey2"><i></i>Redeem center</span>
    <h1 class="pt" id="rdTitle">Dari stiker hologram ke <span>reward top up</span></h1>
    <p class="psub">Punya kode di stiker hologram produk Rapspoint? Klaim rewardnya di sini, lalu pantau statusnya sampai masuk ke akun game.</p>
    <div class="holo" aria-hidden="true"><i></i><b><svg viewBox="0 0 54 44"><use href="#i-hex"/></svg></b><span>KODE</span></div>
@@ -2938,7 +3287,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
 <!-- ================= BANDINGKAN v2 ================= -->
 <section class="page wrap" id="pg-cmp" hidden aria-labelledby="cmTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Bandingkan Akun</b></nav>
- <span class="ey2"><i></i>Match Lab</span>
  <h1 class="pt" id="cmTitle">Bandingkan akun, <span>pilih yang pas</span></h1>
  <p class="psub">Pilih dua akun. Nilai terbaik di tiap kategori ditandai bintang.</p>
  <div class="vsr" id="cmH" style="margin-top:26px">
@@ -2957,7 +3305,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Garansi</b></nav>
  <div class="gah panel">
   <div class="gtx">
-   <span class="ey2"><i></i>RapsService · Proteksi aktif</span>
    <h1 class="pt" id="gaTitle">Akun aman. <span>Selamanya.</span></h1>
    <p class="psub">Setiap akun dari RAPSPOINT dilindungi sistem anti-hackback seumur hidup. Jika terjadi kendala, kami pulihkan atau ganti dengan akun setara.</p>
    <div class="kstats"><div><small>Masa proteksi</small><b>Seumur hidup</b></div><div><small>Biaya klaim</small><b>Rp0</b></div><div><small>Estimasi proses</small><b>5–10 menit</b></div></div>
@@ -2978,7 +3325,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
 <!-- ================= VOUCHER ================= -->
 <section class="page wrap" id="pg-vc" hidden aria-labelledby="vcTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Voucher</b></nav>
- <span class="ey2"><i></i>Voucher</span>
  <h1 class="pt" id="vcTitle">Kode diskon <span>aktif</span></h1>
  <p class="psub">Salin lalu pakai saat checkout top up, joki, atau beli akun.</p>
  <div class="vgrid" id="vcList" style="margin-top:20px"></div>
@@ -2990,7 +3336,6 @@ dialog.psm[open]{animation:pop .24s ease-out}
 <!-- ================= BANTUAN ================= -->
 <section class="page wrap" id="pg-help" hidden aria-labelledby="hpTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Bantuan</b></nav>
- <span class="ey2"><i></i>Pusat bantuan</span>
  <h1 class="pt" id="hpTitle">Ada yang bisa <span>kami bantu?</span></h1>
  <p class="psub">Tim Rapspoint siap membantu top up, joki, jual beli akun, dan pertanyaan lainnya.</p>
  <div class="hbig"><button type="button" class="hcard ai" data-ai><span class="ic"><svg><use href="#i-spark"/></svg></span><span><b>Raps AI · jawab instan</b><small>Cek harga, rekomendasi akun, hitung joki, status pesanan.</small></span><svg><use href="#i-arrow"/></svg></button>
@@ -3640,7 +3985,7 @@ $('#tuBuy').onclick=()=>{const g=TG[tu.g],idv=$('#tuId').value.trim();
 setTuGame('ML');
 
 /* ---------- BELI AKUN ---------- */
-const ba={g:'all',b:'all',q:'',s:'new'};
+const ba={g:'all',b:'all',q:'',s:'new',pg:1,_sig:''};
 const GLIST=[['ML','Mobile Legends','Dari hemat sampai sultan.'],['FF','Free Fire','Bundle, Evo Gun, Elite Pass.'],['eFootball','eFootball','Skuad Epic dan Big Time.']];
 $('#baGames').innerHTML=GLIST.map(g=>`<button type="button" class="gc" data-g="${g[0]}" aria-pressed="false" style="background:radial-gradient(80% 80% at 70% 20%,${GCOL[g[0]][0]},transparent 70%),linear-gradient(160deg,${GCOL[g[0]][1]},#060c2c)"><span class="gi">${gshort(g[0])}</span><b>${g[1]}</b><small>${g[2]}</small><small style="color:var(--yel);font-weight:800">${ACC.filter(a=>a.g===g[0]).length} akun tersedia</small></button>`).join('');
 $('#baG').innerHTML=[['all','Semua'],['ML','Mobile Legends'],['FF','Free Fire'],['eFootball','eFootball']].map(([k,l])=>`<button data-k="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
@@ -3649,8 +3994,12 @@ const baSync=()=>{$$('#baG button').forEach(b=>b.setAttribute('aria-pressed',b.d
 const baRender=()=>{const bd=BUD.find(x=>x[0]===ba.b),q=ba.q.toLowerCase();
  let l=ACC.filter(a=>(ba.g==='all'||a.g===ba.g)&&a.p>=bd[2]&&a.p<=bd[3]&&(!q||(a.id+' '+a.t+' '+a.r).toLowerCase().includes(q)));
  if(ba.s==='lo')l.sort((a,b)=>a.p-b.p);else if(ba.s==='hi')l.sort((a,b)=>b.p-a.p);else if(ba.s==='off')l.sort((a,b)=>offOf(b)-offOf(a));
- $('#baCnt').textContent=`${l.length} akun ditemukan`;
- $('#baGrid').innerHTML=l.length?l.map(card).join(''):'<div class="empty" style="grid-column:1/-1">Belum ada akun yang cocok. Ubah filter, atau <a href="#komunitas" style="color:var(--yel)">minta notif stok di channel WA</a>.</div>'};
+ const sig=[ba.g,ba.b,ba.q,ba.s].join('|');if(sig!==ba._sig){ba.pg=1;ba._sig=sig}
+ const PER=10,tp=Math.max(1,Math.ceil(l.length/PER));if(ba.pg>tp)ba.pg=tp;const f0=(ba.pg-1)*PER,pgl=l.slice(f0,f0+PER);
+ $('#baCnt').textContent=l.length?`Menampilkan ${f0+1}–${f0+pgl.length} dari ${l.length} akun`:'0 akun ditemukan';
+ $('#baPg').innerHTML=tp>1?`<button type="button" data-pg="${ba.pg-1}" ${ba.pg===1?'disabled':''} aria-label="Halaman sebelumnya">Sebelumnya</button>${Array.from({length:tp},(_,i)=>`<button type="button" data-pg="${i+1}" ${i+1===ba.pg?'aria-current="page"':''} aria-label="Halaman ${i+1}">${i+1}</button>`).join('')}<button type="button" data-pg="${ba.pg+1}" ${ba.pg===tp?'disabled':''} aria-label="Halaman berikutnya">Berikutnya</button>`:'';
+ $('#baGrid').innerHTML=l.length?pgl.map(card).join(''):'<div class="empty" style="grid-column:1/-1">Belum ada akun yang cocok. Ubah filter, atau <a href="#komunitas" style="color:var(--yel)">minta notif stok di channel WA</a>.</div>'};
+$('#baPg').onclick=e=>{const b=e.target.closest('[data-pg]');if(!b||b.disabled)return;ba.pg=+b.dataset.pg;baRender();$('#baCnt').scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'})};
 $('#baG').onclick=e=>{const b=e.target.closest('button');if(!b)return;ba.g=b.dataset.k;baSync();baRender()};
 $('#baB').onclick=e=>{const b=e.target.closest('button');if(!b)return;ba.b=b.dataset.k;baSync();baRender()};
 $('#baGames').onclick=e=>{const b=e.target.closest('.gc');if(!b)return;ba.g=ba.g===b.dataset.g?'all':b.dataset.g;baSync();baRender();$('#baGrid').scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'})};
@@ -3730,31 +4079,78 @@ $('#jaSend').onclick=()=>{const[lo,hi]=jaCalc();toast(`Membuka chat CS Jual deng
 const jaFromRakit=()=>{$('#jaG').value='ML';jaRanks();$('#jaS').value=rk.skin;$('#jaR2').value=rk.rare;$('#jaR').value=Math.min(rk.rank,5);jaCalc()};
 
 /* ---------- JOKI ---------- */
-const JK=[['Joki Ranked','Naik rank per bintang. Joki pro yang bermain, kamu tinggal menunggu hasilnya.','rank',1],['Joki Gendong','Main bareng joki pro dan akun tetap kamu pegang, jadi kamu ikut merasakan menangnya.','rank',1.4],['Joki Classic','Win rate seret? Serahkan match classic ke joki yang jago, naiknya bertahap.','qty',3500,'match',10,'Win rate naik bertahap'],['Joki Rising','Akun baru langsung siap ranked. Level naik cepat tanpa grinding.','qty',9000,'level',5,'Sampai level 8'],['Joki Magic Chess','Push rank Magic Chess per bintang, dimainkan pemain yang paham strateginya.','qty',4000,'bintang',10,'Per bintang'],['Joki Akun','Misi, event, atau emblem tuntas tanpa kamu repot login tiap hari.','qty',25000,'misi',1,'Per misi'],['Joki Montage','Ubah highlight match kamu jadi video yang layak dipamerkan.','qty',50000,'video',1,'Durasi 30–60 detik']];
-const jk={t:0,from:4,to:6,q:10,ex:false,pay:null,v:null};
-$('#jkTabs').innerHTML=JK.map((j,i)=>`<button data-i="${i}" aria-pressed="${i===0}">${j[0]}</button>`).join('');
-$('#jkTabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;jk.t=+b.dataset.i;jk.q=JK[jk.t][5]||1;$$('#jkTabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));jkBody()};
-const jkBody=()=>{const j=JK[jk.t];$('#jkName').textContent=j[0];$('#jkDesc').textContent=j[1];
- $('#jkBody').innerHTML=(j[2]==='rank'?`<div class="rankrow"><div><label class="lb2" for="jkFrom">Rank saat ini</label><select class="inp" id="jkFrom">${TIER.slice(0,-1).map((t,i)=>`<option value="${i}" ${i===jk.from?'selected':''}>${t[0]}</option>`).join('')}</select></div><span class="arrow2" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span><div><label class="lb2" for="jkTo">Rank tujuan</label><select class="inp" id="jkTo">${TIER.map((t,i)=>`<option value="${i}" ${i===jk.to?'selected':''}>${t[0]}</option>`).join('')}</select></div></div><div class="errm" id="jkRE" hidden></div>`
- :`<span class="lb2">Jumlah ${j[4]}</span><div class="qty"><button type="button" id="jkMinus" aria-label="Kurangi">−</button><output id="jkQ">${jk.q}</output><button type="button" id="jkPlus" aria-label="Tambah">+</button><span class="hint">${rp2(j[3])} per ${j[4]} · ${j[6]}</span></div>`)
- +`<label class="sw"><input type="checkbox" id="jkEx" ${jk.ex?'checked':''}><span class="tr"></span><span><b>Layanan Express</b><small>Prioritas dan cepat selesai (+30%)</small></span></label>`;
- if(j[2]==='rank'){$('#jkFrom').onchange=e=>{jk.from=+e.target.value;jkSum()};$('#jkTo').onchange=e=>{jk.to=+e.target.value;jkSum()}}
- else{$('#jkMinus').onclick=()=>{jk.q=Math.max(1,jk.q-1);$('#jkQ').textContent=jk.q;jkSum()};$('#jkPlus').onclick=()=>{jk.q=Math.min(200,jk.q+1);$('#jkQ').textContent=jk.q;jkSum()}}
- $('#jkEx').onchange=e=>{jk.ex=e.target.checked;jkSum()};jkSum()};
-const jkCalc=()=>{const j=JK[jk.t];let sub=0,pk='–',days=1;
- if(j[2]==='rank'){if(jk.to<=jk.from)return{err:'Rank tujuan harus lebih tinggi dari rank saat ini.'};let st=0;for(let i=jk.from;i<jk.to;i++){st+=TIER[i][1];sub+=TIER[i][1]*TIER[i][2]}sub*=j[3];pk=`${TIER[jk.from][0]} → ${TIER[jk.to][0]} (${st}★)`;days=Math.max(1,Math.ceil(st/(jk.ex?25:15)))}
- else{sub=j[3]*jk.q;pk=`${jk.q} ${j[4]}`;days=Math.max(1,Math.ceil(jk.q/(jk.ex?12:7)))}
- if(jk.ex)sub*=1.3;return{sub:Math.round(sub/500)*500,pk,days}};
+const JK=[['Joki Ranked','Naik rank per bintang. Joki pro yang bermain, kamu tinggal menunggu hasilnya.','rank'],['Joki Gendong','Main bareng joki pro dan akun tetap kamu pegang, jadi kamu ikut merasakan menangnya.','rank'],['Joki Classic','Win rate seret? Serahkan match classic ke joki yang jago, naiknya bertahap.','pkg'],['Joki Rising','Akun baru langsung siap ranked. Bracket Rising Star dikerjakan sampai tuntas.','pkg'],['Joki Magic Chess','Push rank Magic Chess per bintang, dimainkan pemain yang paham strateginya.','pkg'],['Joki Montage','Ubah highlight match kamu jadi video yang layak dipamerkan.','pkg']];
+/* tier: nama, bintang, warna, reguler, express, gendong */
+const RT=[['Master',16,'#9aa6c8',5000,6000,0],['Grand Master',25,'#cdd8f5',5000,6500,0],['Epic',25,'#2BD4A0',5000,6000,8000],['Legends',25,'#F5A524',6000,7000,9000],['Mythic Grading',25,'#C084FC',4400,4800,5200],['Mythic Romawi',25,'#A78BFA',11000,12000,13000],['Mythical Honor',25,'#60A5FA',12000,13000,16000],['Mythical Glory',25,'#FACC15',16000,17000,20000],['Mythical Immortal',25,'#F0436A',20000,21000,25000]];
+const JPK={2:[['Epic 10 Win',40000],['Legend 10 Win',42500],['Mythic 10 Win',45000],['Honor 10 Win',47500],['Glory 10 Win',50000],['Immortal 10 Win',52500]],3:[['Rising Star Area Bracket (subregional)',85000],['Rising Star Bracket Regional sampai Global Final',145000]],4:[['Grand Master / 4 Star',8000],['Epic / 4 Star',9000],['Legend / 4 Star',10000],['Mythic / 4 Star',16000],['Honor / 4 Star',21000],['Glory / 4 Star',26000]],5:[['Montage Polos',80000],['Montage + Edit',125000],['Joki Montage 3D',190000]]};
+const JHM=[['Joki Hemat Epic 17 Star','#2BD4A0'],['Joki Hemat Legend 14 Star','#F5A524'],['Joki Hemat Mythic 9 Star','#C084FC'],['Joki Hemat Honor 8 Star','#60A5FA'],['Joki Hemat Glory 6 Star','#FACC15'],['Joki Hemat Immortal 5 Star','#F0436A']];
+const JPR=[['Joki Paket 10 Stars Epic',48000,'#2BD4A0'],['Joki Paket 10 Stars Legend',58000,'#F5A524'],['Joki Paket 10 Stars Mythic Romawi',108000,'#A78BFA'],['Joki Paket 10 Stars Honor',118000,'#60A5FA'],['Joki Paket 10 Stars Glory',158000,'#FACC15'],['Joki Paket 10 Stars Immortal',198000,'#F0436A']];
+const jkU={0:['match','Total match'],2:['match','Total match'],4:['paket','Jumlah paket']};
+const jk={t:0,f:{t:2,s:0},o:{t:2,s:10},ex:false,pk:null,n:1,pay:null,v:null,step:0};
+const mdl=c=>`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3l23 13v26L32 61 9 42V16z" fill="${c}" opacity=".22"/><path d="M32 8l18 10.4v20.8L32 56 14 39.2V18.4z" fill="none" stroke="${c}" stroke-width="3.2"/><path d="M32 20l3.7 7.5 8.2 1.2-6 5.8 1.4 8.2-7.3-3.9-7.3 3.9 1.4-8.2-6-5.8 8.2-1.2z" fill="${c}"/></svg>`;
+const jkL=()=>jk.t===1?RT.slice(2):RT;
+const jkAbs=p=>{const L=jkL();let a=0;for(let i=0;i<p.t;i++)a+=L[i][1];return a+p.s};
+const jkRate=t=>jk.t===1?t[5]:(jk.ex?t[4]:t[3]);
+const jkRoman=['I','II','III','IV','V'];
+const jkLbl=p=>{const t=jkL()[p.t],nd=Math.ceil(t[1]/5);return`${t[0]} ${nd-Math.floor(p.s/5)}`};
+const jkPrice=()=>{const L=jkL();let sa=jkAbs(jk.f),sb=jkAbs(jk.o),st=sb-sa,sub=0;if(st<=0)return{st,sub:0};let a=0;for(let i=0;i<L.length;i++){const lo=a,hi=a+L[i][1];const x=Math.max(0,Math.min(sb,hi)-Math.max(sa,lo));sub+=x*jkRate(L[i]);a=hi}return{st,sub}};
+const jkSel=()=>jk.pk?(jk.pk.g==='p'?JPR[jk.pk.i]:null):null;
+const jkCalc=()=>{const j=JK[jk.t];
+ if(j[2]==='rank'){if(jk.pk){const p=JPR[jk.pk.i];return{sub:p[1],pk:p[0].replace('Joki ',''),days:2}}
+  const c=jkPrice();if(c.st<5)return{err:c.st<=0?'Rank tujuan harus lebih tinggi dari rank saat ini.':'Minimal order 5 bintang.',st:c.st};
+  return{sub:Math.round(c.sub/500)*500,pk:`${jkLbl(jk.f)} → ${jkLbl(jk.o)} (${c.st}★)`,days:Math.max(1,Math.ceil(c.st/(jk.ex?25:15))),st:c.st}}
+ if(jk.pk==null)return{err:'Pilih salah satu paket dulu.'};
+ const p=JPK[jk.t][jk.pk.i],n=jkU[jk.t]?jk.n:1;
+ return{sub:p[1]*n,pk:jkU[jk.t]?`${p[0]} × ${n}`:p[0],days:jk.t===5?3:Math.max(1,Math.ceil(n*(jk.t===3?3:1)/(jk.t===4?6:5)))}};
+const jkRank=(k,lab)=>{const p=jk[k],L=jkL(),t=L[p.t];const nb=i=>L[(p.t+i+L.length)%L.length];
+ return`<div class="jrk" data-k="${k}"><span class="jrl">${lab}</span><div class="jcar"><button type="button" class="jarw" data-k="${k}" data-d="-1" aria-label="Tier sebelumnya">‹</button><div class="jmd"><span class="sm">${mdl(nb(-1)[2])}</span><span class="bg">${mdl(t[2])}</span><span class="sm">${mdl(nb(1)[2])}</span></div><button type="button" class="jarw" data-k="${k}" data-d="1" aria-label="Tier berikutnya">›</button></div><b class="jn" style="color:${t[2]}">${jkLbl(p)}</b><div class="jstp"><button type="button" data-k="${k}" data-d="1" data-s="1" aria-label="Tambah bintang">▲</button><output><i>★</i> ${p.s%5}</output><button type="button" data-k="${k}" data-d="-1" data-s="1" aria-label="Kurangi bintang">▼</button></div></div>`};
+const jkBody=()=>{const j=JK[jk.t];$('#jkName').textContent=j[0];$('#jkDesc').textContent=j[1];let h='';
+ if(j[2]==='rank'){
+  if(jk.t===0)h+=`<label class="sw"><input type="checkbox" id="jkEx" ${jk.ex?'checked':''}><span class="tr"></span><span><b>Layanan Express</b><small>Prioritas dan cepat selesai</small></span></label>`;
+  const dim=!!jk.pk;
+  h+=`<div class="jcalc ${dim?'off':''}"><div class="jrr">${jkRank('f','Rank saat ini')}<span class="jarr" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>${jkRank('o','Rank tujuan')}</div></div><div class="jprice" id="jkPrc"></div>`;
+  $('#jkBody').innerHTML=h;
+  const L=[];
+  if(jk.t===0){
+   L.push(`<section class="jsec"><h4>Joki hemat</h4><div class="jcards">${JHM.map(x=>`<div class="jpk off"><span class="jm">${mdl(x[1])}</span><b>${x[0]}</b><em>Tidak tersedia</em></div>`).join('')}</div></section>`);
+   L.push(`<section class="jsec"><h4>Joki paket</h4><div class="jcards">${JPR.map((x,i)=>`<button type="button" class="jpk" data-pi="${i}" aria-pressed="${!!jk.pk&&jk.pk.i===i}"><span class="jm">${mdl(x[2])}</span><b>${x[0].replace('Joki Paket ','Paket ')}</b><small>Gratis montage</small><strong>${rp2(x[1])}</strong><span class="jpb">${jk.pk&&jk.pk.i===i?'Dipilih':'Pilih'}</span></button>`).join('')}</div></section>`)}
+  $('#jkLists').innerHTML=L.join('');
+ }else{
+  const P=JPK[jk.t],u=jkU[jk.t];
+  h+=`<div class="jcards">${P.map((x,i)=>`<button type="button" class="jpk" data-pi="${i}" aria-pressed="${!!jk.pk&&jk.pk.i===i}"><span class="jm">${mdl(['#2BD4A0','#F5A524','#C084FC','#60A5FA','#FACC15','#F0436A'][i%6])}</span><b>${x[0]}</b><strong>${rp2(x[1])}</strong><span class="jpb">${jk.pk&&jk.pk.i===i?'Dipilih':'Pilih'}</span></button>`).join('')}</div>`;
+  if(u)h+=`<div class="jqty"><span class="lb2">${u[1]}${jk.t!==4?' (kelipatan 10)':''}</span><div class="qty"><button type="button" id="jkMinus" aria-label="Kurangi">−</button><output id="jkQ">${jk.t!==4?jk.n*10:jk.n}</output><button type="button" id="jkPlus" aria-label="Tambah">+</button></div></div>`;
+  h+=`<div class="jprice" id="jkPrc"></div>`;
+  $('#jkBody').innerHTML=h;$('#jkLists').innerHTML='';
+ }
+ jkSide();jkSum()};
+const jkSide=()=>{const j=JK[jk.t];$('#jkPLT').innerHTML='Daftar harga <span>'+j[0].replace('Joki ','')+'</span>';
+ const pt=$('#jkPT');pt.hidden=jk.t!==0;if(jk.t===0)pt.innerHTML=['Reguler','Express'].map((x,i)=>`<button type="button" data-e="${i}" aria-pressed="${(+jk.ex)===i}">${x}</button>`).join('');
+ if(j[2]==='rank'){const L=jkL();$('#jkPL').innerHTML=`<div class="jtl">${L.map(t=>`<div class="jt2"><span class="jm">${mdl(t[2])}</span><b>${t[0]}</b><em>${rp2(jkRate(t)*(t[0]==='Mythic Grading'?25:1))}</em>${t[0]==='Mythic Grading'?'<small>per grading</small>':'<small>per bintang</small>'}</div>`).join('')}</div>`}
+ else $('#jkPL').innerHTML=`<ul class="jprl">${JPK[jk.t].map(x=>`<li><span>${x[0]}</span><b>${rp2(x[1])}</b></li>`).join('')}</ul>`};
 const JF=mkFull('jk','Joki',()=>{const c=jkCalc();return c.err?0:c.sub});
-const jkSum=()=>{const c=jkCalc(),j=JK[jk.t];const re=$('#jkRE');if(re){re.hidden=!c.err;re.textContent=c.err||''}
- const sub=c.err?0:c.sub;
- $('#jkSL').textContent=j[0]+(jk.ex?' · Express':'');$('#jkSP').textContent=c.err?'–':c.pk;$('#jkSE').textContent=c.err?'–':`± ${c.days} hari`;JF.sum();
- };
+const jkSum=()=>{const c=jkCalc(),j=JK[jk.t];const pr=$('#jkPrc');
+ if(pr)pr.innerHTML=c.err?`<span class="e">${esc(c.err)}</span>`:`<span>${j[2]==='rank'&&!jk.pk?c.st+' bintang':'Harga paket'}</span><b>${rp2(c.sub)}</b>`;
+ $('#jkSL').textContent=j[0]+(jk.ex&&jk.t===0?' · Express':'');$('#jkSP').textContent=c.err?'–':c.pk;$('#jkSE').textContent=c.err?'–':`± ${c.days} hari`;
+ JF.sum();$('#jkNext').disabled=!!c.err};
+const jkStepVal=()=>{const c=jkCalc();if(c.err){toast(c.err);return false}return true};
+$('#jkTabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;jk.t=+b.dataset.i;jk.pk=null;jk.n=1;if(jk.t===1){jk.f={t:0,s:0};jk.o={t:0,s:10}}else{jk.f={t:2,s:0};jk.o={t:2,s:10}}jk.ex=false;$$('#jkTabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));jkBody()};
+$('#pg-joki .jmain').addEventListener('click',e=>{
+ const ar=e.target.closest('.jarw,.jstp button');if(ar){const p=jk[ar.dataset.k],L=jkL(),d=+ar.dataset.d;
+  if(ar.dataset.s){const max=L.reduce((a,t)=>a+t[1],0),v=Math.max(0,Math.min(max-1,jkAbs(p)+d));let a=0,i=0;while(i<L.length-1&&v>=a+L[i][1]){a+=L[i][1];i++}p.t=i;p.s=v-a}
+  else{p.t=(p.t+d+L.length)%L.length;p.s=Math.min(p.s,L[p.t][1]-1)}
+  jk.pk=null;jkBody();return}
+ const pc=e.target.closest('.jpk[data-pi]');if(pc){const i=+pc.dataset.pi;jk.pk=jk.pk&&jk.pk.i===i?null:{g:'p',i};jkBody();return}
+ if(e.target.id==='jkPlus'){jk.n=Math.min(50,jk.n+1);jkBody();return}
+ if(e.target.id==='jkMinus'){jk.n=Math.max(1,jk.n-1);jkBody();return}});
+$('#pg-joki .jmain').addEventListener('change',e=>{if(e.target.id==='jkEx'){jk.ex=e.target.checked;jk.pk=null;jkBody()}});
+$('#jkPT').onclick=e=>{const b=e.target.closest('button');if(!b)return;jk.ex=b.dataset.e==='1';jk.pk=null;jkBody()};
 $('#jkId').addEventListener('input',jkSum);
-$('#jkBuy').onclick=()=>{const c=jkCalc();if(c.err){toast(c.err);return}
- const id=$('#jkId').value.trim();if(!/^\d{5,12}$/.test(id)){showErr($('#jkId'),$('#jkIdE'),'User ID berisi 5–12 angka.');$('#jkId').focus();return}showErr($('#jkId'),$('#jkIdE'),'');
+$('#jkNext').onclick=()=>{
+ const c=jkCalc();if(c.err){toast(c.err);$('#jkBody').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});return}
+ const id=$('#jkId').value.trim();if(!/^\d{5,12}$/.test(id)){showErr($('#jkId'),$('#jkIdE'),'User ID berisi 5–12 angka.');$('#jkId').scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});$('#jkId').focus({preventScroll:true});return}showErr($('#jkId'),$('#jkIdE'),'');
  const j=JK[jk.t];
- JF.submit({type:'Joki',item:`${j[0]} · ${c.pk}`,note:($('#jkNote')?.value||'').trim(),rows:[['Layanan',j[0]+(jk.ex?' (Express)':'')],['Paket',c.pk],['Estimasi selesai',`± ${c.days} hari`],['User ID',id],...($('#jkZone').value?[['Zone',$('#jkZone').value]]:[]),['Login lewat',$('#jkLog').value]]})};
+ JF.submit({type:'Joki',item:`${j[0]} · ${c.pk}`,note:($('#jkNote')?.value||'').trim(),rows:[['Layanan',j[0]+(jk.ex&&jk.t===0?' (Express)':'')],['Paket',c.pk],['Estimasi selesai',`± ${c.days} hari`],['User ID',id],...($('#jkZone').value?[['Zone',$('#jkZone').value]]:[]),['Login lewat',$('#jkLog').value]]})};
+$('#jkTop').onclick=e=>{e.preventDefault();$('#jkTabs').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})};
 jkBody();
 
 /* ---------- LACAK v12 ---------- */
@@ -3817,7 +4213,7 @@ $('#tlQ').oninput=e=>{tlQ=e.target.value.trim().toLowerCase();tlRender()};
 tlRender();
 
 /* ---------- JOKI: gambar jenis ---------- */
-const JKE=[['j-rank','#2F6BFF','#1640C8'],['j-carry','#8B5CF6','#3B1C8C'],['j-classic','#F0436A','#8E1A55'],['j-rising','#FF8A3D','#B3401A'],['j-chess','#2BD47D','#0F6B3C'],['j-akun','#4C86FF','#16289a'],['j-montage','#EC4899','#6b1d73']];
+const JKE=[['j-rank','#2F6BFF','#1640C8'],['j-carry','#8B5CF6','#3B1C8C'],['j-classic','#F0436A','#8E1A55'],['j-rising','#FF8A3D','#B3401A'],['j-chess','#2BD47D','#0F6B3C'],['j-montage','#EC4899','#6b1d73']];
 $('#jkTabs').innerHTML=JK.map((j,i)=>`<button type="button" class="jt" data-i="${i}" aria-pressed="${i===0}" style="--j1:${JKE[i][1]};--j2:${JKE[i][2]}"><span class="im"><!-- ganti dengan <img> ilustrasi jenis joki --><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#${JKE[i][0]}"/></svg></span><b>${j[0]}</b></button>`).join('');
 const jkArt=()=>{const e=JKE[jk.t];$('#jkBig use').setAttribute('href','#'+e[0]);const h=$('#jkHero');h.style.setProperty('--a1',e[1]);h.style.setProperty('--a2',e[2])};
 $('#jkTabs').addEventListener('click',e=>{if(e.target.closest('button'))jkArt()});jkArt();
@@ -4173,24 +4569,29 @@ const payPage=inv=>{clearInterval(pyTimer);const el=$('#pg-bayar');const o=ORD.f
  if(!o){el.innerHTML=`<nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Pembayaran</b></nav><div class="panel" style="padding:36px;text-align:center"><h1 class="pt" id="pyTitle" style="font-size:30px">Pesanan tidak ditemukan</h1><p class="psub" style="margin:0 auto 18px">Pesanan disimpan di browser ini. Coba cek lewat nomor invoice.</p><a class="btn btn-y" href="#lacak">Lacak pesanan</a></div>`;return}
  const p=o.pay||PAY[0],grp=p[4]||'QRIS';let ch='m-Banking';
  const vaN=grp==='Bank'?(p[0].startsWith('BCA')?'39358':p[0].startsWith('BRI')?'88810':p[0].startsWith('Mandiri')?'89508':p[0].startsWith('BNI')?'88080':'88000')+String(hsh(o.inv+'va')).padStart(10,'0').slice(0,10):grp==='Gerai'?'RP'+hsh(o.inv).toString(36).toUpperCase().padStart(8,'0').slice(0,8):'';
- const draw=()=>{const left=Math.max(0,(o.exp||0)-Date.now()),st=o.step>=2?'ok':left<=0?'exp':'wait';const m=String(left/60000|0).padStart(2,'0'),s=String((left%60000)/1000|0).padStart(2,'0');
-  const amt=rp2(o.total);
-  let panel='';
-  if(st==='ok')panel=`<div class="pyp"><div class="wl" style="background:var(--ok);color:#04210f"><svg style="width:34px;height:34px"><use href="#i-check"/></svg></div><h3 style="font-size:22px;margin:0 0 6px">Pembayaran diterima</h3><p class="hint">Pesananmu sedang diproses. Lihat tahapannya kapan saja di halaman Lacak.</p><div class="pybtns"><a class="btn btn-y" href="#lacak" data-inv="${o.inv}" data-type="${o.type}">Lacak pesanan</a><a class="btn btn-o" href="${pyBack[o.type]||'#beranda'}">Pesan lagi</a></div></div>`;
-  else if(st==='exp')panel=`<div class="pyp"><div class="wl" style="background:var(--red)"><svg style="width:34px;height:34px"><use href="#i-warn"/></svg></div><h3 style="font-size:22px;margin:0 0 6px">Waktu pembayaran habis</h3><p class="hint">Pesanan ini kedaluwarsa. Buat pesanan baru untuk melanjutkan.</p><div class="pybtns"><a class="btn btn-y" href="${pyBack[o.type]||'#beranda'}">Buat pesanan baru</a></div></div>`;
-  else{let body='';
-   if(grp==='QRIS')body=`<p class="hint" style="margin:0">Scan atau unduh kode QR</p><div class="qr">${qrSvg(o.inv)}<em>CONTOH</em></div><div class="amt">${amt}</div><div class="pybtns"><button class="btn btn-o" id="pyDl" type="button"><svg class="ico"><use href="#i-upload"/></svg>Unduh QR</button><button class="btn btn-o" id="pySim" type="button">Simulasikan scan</button></div>`;
-   else if(grp==='E-Wallet')body=`<div class="wl" style="background:${p[3]}">${p[1]}</div><h3 style="font-size:20px;margin:0">Bayar lewat ${p[0]}</h3><div class="amt">${amt}</div><p class="hint">Kamu akan diarahkan ke aplikasi ${p[0]} untuk menyetujui pembayaran.</p><div class="pybtns"><button class="btn btn-y" id="pyOpen" type="button">Buka aplikasi ${p[0]}</button></div>`;
-   else if(grp==='Bank'){const va=vaN;body=`<div class="wl" style="background:${p[3]}">${p[1]}</div><p class="hint" style="margin:0">Nomor ${p[0]}</p><div class="va">${va.replace(/(\d{4})(?=\d)/g,'$1 ')}</div><div class="amt">${amt}</div><div class="pybtns"><button class="btn btn-o" type="button" data-copy="${va}"><svg class="ico"><use href="#i-copy"/></svg>Salin nomor VA</button><button class="btn btn-y" id="pySim" type="button">Bayar lewat m-Banking</button></div>`}
-   else{const code=vaN;body=`<div class="wl" style="background:${p[3]}">${p[1]}</div><p class="hint" style="margin:0">Kode pembayaran ${p[0]}</p><div class="va">${code}</div><div class="amt">${amt}</div><div class="pybtns"><button class="btn btn-o" type="button" data-copy="${code}"><svg class="ico"><use href="#i-copy"/></svg>Salin kode</button><button class="btn btn-y" id="pySim" type="button">Simulasikan bayar di kasir</button></div>`}
-   panel=`<div class="pyp">${body}<div class="pybtns"><button class="btn btn-o" id="pyChk" type="button">Cek status pembayaran</button><button class="btn btn-o cta" id="pyDone" type="button" style="margin:0">Saya sudah bayar</button><a class="btn btn-g" href="#" data-cs><svg class="ico"><use href="#i-wa"/></svg>Konfirmasi lewat WhatsApp</a></div><p class="pydemo">Demo. Instruksi pembayaran asli muncul setelah terhubung ke payment gateway.</p></div>`}
-  const rows=(o.rows||[]).map(r=>`<div class="pyrow"><span>${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join('');
-  el.innerHTML=`<nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Pembayaran</b></nav>
-  <div class="pyh"><span class="sec"><svg><use href="#i-lock"/></svg>Pembayaran aman</span><h1 id="pyTitle">Selesaikan pembayaranmu</h1><p class="psub" style="margin:0 auto">Pesanan <b>${o.inv}</b> ${st==='ok'?'sudah dibayar.':'menunggu pembayaran.'}</p></div>
-  <div class="pyb ${st}">${st==='wait'?`<span>Menunggu pembayaran</span><span class="tm" id="pyTm">${m}:${s}</span><span>sisa waktu</span>`:st==='ok'?'<span>Pembayaran diterima</span>':'<span>Kedaluwarsa</span>'}</div>
-  <div class="pyg"><div><div class="panel pycard"><h3><svg><use href="#i-doc"/></svg>Rincian pesanan</h3><div class="in"><div class="pyrow"><span>No. invoice</span><b>${o.inv} <button class="cartb" style="display:inline-grid;width:30px;height:30px;vertical-align:middle;margin-left:6px" data-copy="${o.inv}" aria-label="Salin invoice" type="button"><svg><use href="#i-copy"/></svg></button></b></div><div class="pyrow"><span>Waktu</span><b>${new Date(o.time).toLocaleString('id-ID',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}</b></div><div class="pyrow"><span>Jenis</span><b>${o.type}</b></div><div class="pyrow"><span>Pesanan</span><b>${esc(o.item)}</b></div><div class="pyrow"><span>Metode</span><b>${esc(p[0])}</b></div><div class="pyrow"><span>Email</span><b>${esc(o.email||"–")}</b></div><div class="pyrow"><span>No. telepon</span><b>${esc(o.wa)}</b></div>${o.tg?`<div class="pyrow"><span>Telegram</span><b>${esc(o.tg)}</b></div>`:""}${o.note?`<div class="pyrow"><span>Catatan</span><b>${esc(o.note)}</b></div>`:""}<div class="pyrow tt"><span>Total pembayaran</span><b>${amt}</b></div></div></div>${rows?`<div class="panel pycard" style="margin-top:16px"><h3><svg><use href="#${o.type==='Akun'?'i-bag':o.type==='Joki'?'i-head':'i-user'}"/></svg>${o.type==='Akun'?'Informasi akun':o.type==='Joki'?'Informasi joki & akun':'Informasi akun game'}</h3><div class="in">${rows}</div></div>`:''}</div>
-  <div class="panel pycard"><h3><svg><use href="#${PGI[grp]}"/></svg>${esc(p[0])}</h3>${panel}</div></div>
-  ${st==='wait'?`<h2 class="grp" style="margin-top:var(--gap)">Cara membayar</h2>${grp==='Bank'?`<div class="pych" role="group" aria-label="Kanal">${Object.keys(PYB).map(k=>`<button type="button" data-ch="${k}" aria-pressed="${k===ch}">${k}</button>`).join('')}</div>`:''}<div class="pysteps">${(grp==='Bank'?PYB[ch]:PYIN[grp]).map((x,i)=>`<div><i>${i+1}</i>${x}</div>`).join('')}</div>`:''}`};
+ const PYT=Math.max(1,(o.exp||0)-(o.time||0)),RC=2*Math.PI*52,GL={QRIS:'QRIS',  'E-Wallet':'E-Wallet',Bank:'Mobile Banking',Gerai:'Gerai ritel'};
+ const draw=()=>{const left=Math.max(0,(o.exp||0)-Date.now()),st=o.step>=2?'ok':left<=0?'exp':'wait';
+  const mm=String(left/60000|0).padStart(2,'0'),ss=String((left%60000)/1000|0).padStart(2,'0'),amt=rp2(o.total),frac=Math.min(1,left/PYT);
+  const act=st==='ok'?2:1;
+  const stepper=`<ol class="pystp" aria-label="Tahapan pesanan">${['Pesanan dibuat','Pembayaran','Diproses','Selesai'].map((x,i)=>`<li class="${i<act?'done':i===act?(st==='exp'?'bad':'cur'):''}"><i>${i<act?'<svg><use href="#i-check"/></svg>':st==='exp'&&i===act?'!':i+1}</i><span>${x}</span></li>`).join('')}</ol>`;
+  const badge=st==='ok'?'<div class="pyok"><svg><use href="#i-check"/></svg></div>':st==='exp'?'<div class="pyok bad"><svg><use href="#i-warn"/></svg></div>':`<div class="pyring ${left<300000?'lo':''}" id="pyRing" role="timer" aria-label="Sisa waktu pembayaran"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="bg" cx="60" cy="60" r="52"/><circle class="fg" id="pyArc" cx="60" cy="60" r="52" stroke-dasharray="${RC.toFixed(1)}" stroke-dashoffset="${(RC*(1-frac)).toFixed(1)}"/></svg><div><b id="pyTm">${mm}:${ss}</b><small>sisa waktu</small></div></div>`;
+  const hT=st==='ok'?'Pembayaran diterima':st==='exp'?'Waktu pembayaran habis':'Selesaikan pembayaranmu';
+  const hS=st==='ok'?`Pesanan <b>${o.inv}</b> sudah lunas dan sedang diproses.`:st==='exp'?`Pesanan <b>${o.inv}</b> kedaluwarsa. Buat pesanan baru untuk melanjutkan.`:`Bayar sebelum waktu habis supaya pesanan <b>${o.inv}</b> tidak hangus.`;
+  const hero=`<div class="pyhero ${st}" style="--mc:${p[3]}">${stepper}<div class="pyhm"><div class="pyht"><h1 id="pyTitle">${hT}</h1><p>${hS}</p><div class="pyamt"><div><small>Total pembayaran</small><b>${amt}</b></div>${st==='wait'?`<button type="button" class="pycp" data-copy="${o.total}"><svg><use href="#i-copy"/></svg>Salin nominal</button>`:''}</div></div>${badge}</div></div>`;
+  let main='';
+  if(st==='ok')main=`<div class="pycard2 pydone"><div class="pyburst" aria-hidden="true">${Array.from({length:14},(_,i)=>`<i style="--a:${i*360/14}deg;--d:${i%2?58:78}px;--c:${['#FEE500','#2B64F4','#2BD47D','#F0436A','#8B5CF6'][i%5]}"></i>`).join('')}</div><h2>Terima kasih, pembayaranmu masuk</h2><p>${amt} sudah kami catat. Kamu tidak perlu melakukan apa-apa lagi, kabar berikutnya datang lewat WhatsApp.</p><ol class="flw" style="--n:3"><li><span class="nn">1</span><b>Pembayaran</b><p>Sudah lunas.</p></li><li><span class="nn">2</span><b>Diproses</b><p>Pesananmu sedang disiapkan.</p></li><li><span class="nn">3</span><b>Selesai</b><p>Kamu dapat kabar saat selesai.</p></li></ol><div class="pyact"><a class="btn btn-y" href="#lacak" data-inv="${o.inv}" data-type="${o.type}">Lacak pesanan</a><a class="btn btn-o" href="${pyBack[o.type]||'#beranda'}">Pesan lagi</a></div></div>`;
+  else if(st==='exp')main=`<div class="pycard2 pydone"><h2>Pesanan ini sudah kedaluwarsa</h2><p>Tenang, tidak ada biaya yang terpotong. Buat pesanan baru dan bayar sebelum waktu habis.</p><div class="pyact"><a class="btn btn-y" href="${pyBack[o.type]||'#beranda'}">Buat pesanan baru</a><a class="btn btn-o" href="#" data-cs>Hubungi CS</a></div></div>`;
+  else{let body='',cta='';
+   if(grp==='QRIS'){body=`<div class="pyqr"><div class="qrbox"><span class="cn a"></span><span class="cn b"></span><span class="cn c"></span><span class="cn d"></span><div class="qr">${qrSvg(o.inv)}<em>CONTOH</em></div><i class="scan"></i></div><div class="qrside"><b>Scan dengan aplikasi apa saja</b><p>Semua m-banking dan e-wallet yang mendukung QRIS bisa dipakai.</p><div class="pychips"><span>GoPay</span><span>OVO</span><span>DANA</span><span>ShopeePay</span><span>m-Banking</span></div><button class="btn btn-o btn-s" id="pyDl" type="button"><svg class="ico"><use href="#i-upload"/></svg>Unduh QR</button></div></div>`;cta=`<button class="btn btn-y pycta" id="pySim" type="button">Simulasikan scan QR</button>`}
+   else if(grp==='E-Wallet'){body=`<div class="pyapp"><span class="lg" style="background:${p[3]}">${p[1]}</span><div><b>Bayar lewat ${p[0]}</b><p>Kamu akan diarahkan ke aplikasi ${p[0]} untuk menyetujui pembayaran. Pastikan saldo cukup.</p></div></div>`;cta=`<button class="btn btn-y pycta" id="pyOpen" type="button">Buka aplikasi ${p[0]}</button>`}
+   else{const v=vaN,lbl=grp==='Bank'?'Nomor Virtual Account':'Kode pembayaran';body=`<div class="pyva"><small>${lbl} ${p[0]}</small><div class="vn"><b>${grp==='Bank'?v.replace(/(\d{4})(?=\d)/g,'$1 '):v}</b><button type="button" class="pycp" data-copy="${v}"><svg><use href="#i-copy"/></svg>Salin</button></div><div class="vm"><span>Penerima<b>RAPSPOINT</b></span><span>Nominal<b>${amt}</b></span></div></div>`;cta=`<button class="btn btn-y pycta" id="pySim" type="button">${grp==='Bank'?'Bayar lewat m-Banking':'Simulasikan bayar di kasir'}</button>`}
+   main=`<div class="pycard2"><div class="pymh"><span class="lg" style="background:${p[3]}">${p[1]}</span><div><b>${esc(p[0])}</b><small>${GL[grp]||grp}</small></div><span class="pylive"><i></i>Menunggu pembayaran</span></div>${body}${cta}<div class="pyghost"><button class="btn btn-o btn-s" id="pyChk" type="button">Cek status</button><button class="btn btn-o btn-s" id="pyDone" type="button">Saya sudah bayar</button><a class="btn btn-o btn-s" href="#" data-cs><svg class="ico"><use href="#i-wa"/></svg>WhatsApp</a></div><p class="pydemo">Demo. Instruksi pembayaran asli muncul setelah terhubung ke payment gateway.</p></div>
+   <div class="pycard2 pyhow"><h3>Cara membayar lewat ${esc(p[0])}</h3>${grp==='Bank'?`<div class="pych" role="group" aria-label="Kanal">${Object.keys(PYB).map(k=>`<button type="button" data-ch="${k}" aria-pressed="${k===ch}">${k}</button>`).join('')}</div>`:''}<ol class="flw v" style="--n:6">${(grp==='Bank'?PYB[ch]:PYIN[grp]).map((x,i)=>`<li><span class="nn">${i+1}</span><b>${x}</b></li>`).join('')}</ol></div>`}
+  const R=(k,v)=>`<div class="pyrow"><span>${k}</span><b>${v}</b></div>`;
+  const rows=(o.rows||[]).map(r=>R(esc(r[0]),esc(r[1]))).join('');
+  const side=`<aside class="pyrc"><div class="rcp"><div class="tkh"><span class="tkt">${esc(o.type)}</span><b>${esc(o.item)}</b></div><div class="tkb">${R('No. invoice',`${o.inv} <button class="cartb pyc2" data-copy="${o.inv}" aria-label="Salin invoice" type="button"><svg><use href="#i-copy"/></svg></button>`)}${R('Waktu',new Date(o.time).toLocaleString('id-ID',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}))}${R('Metode',esc(p[0]))}${R('Email',esc(o.email||'–'))}${R('No. telepon',esc(o.wa))}${o.tg?R('Telegram',esc(o.tg)):''}${o.note?R('Catatan',esc(o.note)):''}${rows?`<div class="tks">${o.type==='Akun'?'Informasi akun':o.type==='Joki'?'Informasi joki dan akun':'Informasi akun game'}</div>${rows}`:''}</div><div class="tkc" aria-hidden="true"></div><div class="tkt2"><span>Total</span><b>${amt}</b></div></div><div class="pytr"><span><svg><use href="#i-lock"/></svg>Data aman</span><span><svg><use href="#i-bolt"/></svg>Proses otomatis</span><span><svg><use href="#i-chat"/></svg>CS 24 jam</span></div></aside>`;
+  el.innerHTML=`<nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Pembayaran</b></nav>${hero}<div class="pycols"><div class="pymain">${main}</div>${side}</div>`};
+ const pyTick=()=>{const left=Math.max(0,o.exp-Date.now()),t=$('#pyTm'),arc=$('#pyArc'),rg=$('#pyRing');if(t)t.textContent=String(left/60000|0).padStart(2,'0')+':'+String((left%60000)/1000|0).padStart(2,'0');if(arc)arc.setAttribute('stroke-dashoffset',(RC*(1-Math.min(1,left/PYT))).toFixed(1));if(rg)rg.classList.toggle('lo',left<300000)};
  draw();
  el.onclick=async e=>{const c=e.target.closest('[data-copy]');
   if(c){try{await navigator.clipboard.writeText(c.dataset.copy);toast('Disalin')}catch(_){toast('Salin manual: '+c.dataset.copy)}return}
@@ -4198,10 +4599,10 @@ const payPage=inv=>{clearInterval(pyTimer);const el=$('#pg-bayar');const o=ORD.f
   const ch2=e.target.closest('[data-ch]');if(ch2){ch=ch2.dataset.ch;draw();return}
   const fin=()=>{o.step=2;o.paidAt=Date.now();store.set('rp_orders',ORD.slice(0,30));draw();toast('Pembayaran diterima');scrollTo(0,0)};
   if(e.target.closest('#pyOpen')||e.target.closest('#pySim')){psmRun(o,p,grp,vaN,fin);return}
-  if(e.target.closest('#pyChk')){toast('Belum ada pembayaran masuk. Selesaikan di aplikasi, lalu cek lagi.');return}
+  if(e.target.closest('#pyChk')){const bt=e.target.closest('#pyChk');if(bt.disabled)return;bt.disabled=true;bt.textContent='Memeriksa…';setTimeout(()=>{bt.disabled=false;bt.textContent='Cek status';toast('Belum ada pembayaran masuk. Selesaikan di aplikasi, lalu cek lagi.')},1100);return}
   if(e.target.closest('#pyDl')){const blob=new Blob([qrSvg(o.inv)],{type:'image/svg+xml'}),u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download='qr-'+o.inv+'.svg';l.click();setTimeout(()=>URL.revokeObjectURL(u),500);return}
   if(e.target.closest('#pyDone')){o.step=2;o.paidAt=Date.now();store.set('rp_orders',ORD.slice(0,30));draw();toast('Pembayaran dicatat');scrollTo(0,0)}};
- if(o.step<2)pyTimer=setInterval(()=>{if(document.hidden)return;const left=Math.max(0,o.exp-Date.now());if(left<=0){clearInterval(pyTimer);draw();return}const t=$('#pyTm');if(t)t.textContent=String(left/60000|0).padStart(2,'0')+':'+String((left%60000)/1000|0).padStart(2,'0')},1000)};
+ if(o.step<2)pyTimer=setInterval(()=>{if(document.hidden)return;if(Math.max(0,o.exp-Date.now())<=0){clearInterval(pyTimer);draw();return}pyTick()},1000)};
 
 /* ---------- VOUCHER ---------- */
 const vTitle=v=>v.pct?`Diskon ${v.pct}%`:`Potongan ${rp2(v.amt)}`;
@@ -4362,16 +4763,7 @@ addEventListener('hashchange',route);route();
 /* ---------- v24: FAQ jual akun + daftar harga joki ---------- */
 {const JAF=[['Berapa lama proses valuasi?','Biasanya CS membalas dalam beberapa menit di jam operasional. Estimasi keluar setelah screenshot profil dan data akun lengkap diterima.'],['Apakah estimasi awal sama dengan harga akhir?','Tidak selalu. Angka di kalkulator hanya perkiraan kasar. Harga final ditentukan CS setelah mengecek akun, dan kamu boleh menolaknya tanpa biaya.'],['Akun apa saja yang bisa dijual?','Mobile Legends, Free Fire, dan eFootball. Akun harus milikmu sendiri, bisa dilogin, dan tidak sedang terkena sanksi.'],['Data apa yang perlu disiapkan?','Jumlah skin dan hero, rank tertinggi, emblem, serta screenshot profil. Makin lengkap, makin akurat penilaiannya.'],['Kapan dana dikirim?','Setelah harga disepakati dan serah terima akun selesai sesuai arahan CS, dana dikirim ke rekening atau e-wallet atas namamu.'],['Bagaimana menghindari penipuan?','Semua komunikasi lewat CS resmi Rapspoint. Jangan kirim data login ke akun lain yang mengaku sebagai tim kami.'],['Apakah ada biaya untuk cek estimasi?','Tidak. Cek estimasi dan valuasi gratis, tanpa komitmen untuk menjual.']];
  $('#jaFaq').innerHTML=JAF.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
- const pl=[['Joki Ranked',JK[0][3]],['Joki Gendong',JK[1][3]],['Ranked Express',JK[0][3]*1.3]];let pt=0;
- const r5=n=>Math.round(n/500)*500;
- const drawP=()=>{const m=pl[pt][1];$('#jkPT').innerHTML=pl.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===pt}">${x[0]}</button>`).join('');
-  $('#jkPN').textContent=pt===1?'Akunmu tetap kamu pegang, joki bermain bersamamu.':pt===2?'Prioritas dan cepat selesai (+30%).':'Joki pro yang bermain, kamu tinggal menunggu.';
-  $('#jkPR').innerHTML=`<thead><tr><th>Rank</th><th>Bintang</th><th>Per bintang</th><th>Total rank</th></tr></thead><tbody>${TIER.slice(0,-1).map(t=>`<tr><th scope="row">${t[0]}</th><td>${t[1]}</td><td>${rp2(r5(t[2]*m))}</td><td>${rp2(r5(t[1]*t[2]*m))}</td></tr>`).join('')}</tbody>`};
- drawP();
- $('#jkPT').onclick=e=>{const b=e.target.closest('button');if(!b)return;pt=+b.dataset.i;drawP()};
- $('#jkPQ').innerHTML=`<thead><tr><th>Layanan</th><th>Harga</th><th>Satuan</th><th></th></tr></thead><tbody>${JK.map((j,i)=>j[2]==='qty'?`<tr><th scope="row">${j[0]}</th><td>${rp2(j[3])}</td><td>per ${j[4]}</td><td><button class="btn btn-o btn-s" type="button" data-sel="${i}">Pilih</button></td></tr>`:'').join('')}</tbody>`;
- $('#jkPQ').onclick=e=>{const b=e.target.closest('[data-sel]');if(!b)return;const t=$('#jkTabs').querySelector(`[data-i="${b.dataset.sel}"]`);if(t){t.click();$('#jkTabs').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}};
- $('#jkTop').onclick=e=>{e.preventDefault();$('#jkTabs').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}}
+}
 }
 </script>
 </body>
