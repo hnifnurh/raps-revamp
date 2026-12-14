@@ -4038,6 +4038,78 @@ main .btn,.page .btn{min-height:46px!important;font-size:15px!important;border-r
 }
 .orb::before{display:none!important;content:none!important}
 .orb{background:radial-gradient(circle at 32% 26%,#9fd2ff,#3aa0ff 34%,#1a6fe0 62%,#0b3a9a 100%)!important;border-color:rgba(140,205,255,.65)!important;box-shadow:inset -6px -8px 14px rgba(0,0,0,.3),0 0 26px rgba(40,150,255,.55),0 10px 22px rgba(0,0,0,.45)!important}
+.ring::after{display:none!important;content:none!important}
+.nf{position:relative;isolation:isolate;overflow:hidden;margin-top:clamp(40px,6vw,80px);text-align:center}
+body.sub .nf{margin-top:60px}
+.nf-sky{position:absolute;left:0;right:0;top:0;height:clamp(320px,34vw,460px);z-index:-1;pointer-events:none}
+.nf-planet{position:absolute;left:50%;top:clamp(120px,12vw,170px);width:max(1500px,180vw);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;
+background:radial-gradient(closest-side,#0b1a5e 88%,#16349c 96%,#2f6bff 99.2%,transparent 100%);box-shadow:0 0 120px 30px rgba(47,107,255,.35)}
+.nf-planet::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(40% 6% at 50% 0%,rgba(143,200,255,.55),transparent 100%)}
+.nf-ring{position:absolute;left:50%;top:clamp(30px,3vw,46px);width:min(620px,92vw);height:clamp(64px,7vw,96px);transform:translateX(-50%) rotate(-3deg);border-radius:50%;border:2px solid rgba(254,229,0,.55);box-shadow:0 0 18px rgba(254,229,0,.25)}
+.nf-ring i{position:absolute;left:50%;top:50%;width:0;height:0;animation:nfmx 7s ease-in-out infinite alternate}
+.nf-ring i::after{content:"";position:absolute;left:-6px;top:-6px;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff9c4,#FEE500 60%);box-shadow:0 0 12px #FEE500;animation:nfmy 7s ease-in-out -3.5s infinite alternate}
+@keyframes nfmx{from{transform:translateX(calc(min(310px,46vw)*-1))}to{transform:translateX(min(310px,46vw))}}
+@keyframes nfmy{from{transform:translateY(calc(clamp(32px,3.5vw,48px)*-1))}to{transform:translateY(clamp(32px,3.5vw,48px))}}
+.nf-in{position:relative;padding-top:clamp(42px,4.4vw,64px)}
+.nf-tag{margin:0;font:700 clamp(30px,4.6vw,58px)/1 var(--h);letter-spacing:.01em;color:#fff;text-shadow:0 0 30px rgba(76,134,255,.7)}
+.nf-tag b{color:var(--yel);text-shadow:0 0 30px rgba(254,229,0,.45)}
+.nf-help{display:flex;align-items:center;gap:14px;max-width:720px;margin:clamp(70px,8vw,110px) auto 0;padding:14px 14px 14px 16px;border-radius:22px;border:1px solid rgba(120,170,255,.45);background:rgba(10,26,92,.72);backdrop-filter:blur(8px);text-align:left;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.nf-help img{width:50px;height:50px;flex:none;border-radius:50%;object-fit:cover;border:2px solid #4C86FF;background:#0E1579}
+.nf-help .t{flex:1;min-width:0}
+.nf-help b{display:block;font:700 18px var(--h)}
+.nf-help small{color:#c9d3f5;font-size:13.5px}
+.nf-help .a{display:flex;gap:8px;flex:none}
+.nf-help .btn{min-height:46px!important;padding:0 16px;font-size:14.5px!important}
+.nf-brand{margin-top:34px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.nf-brand p{margin:0;color:#aab6e0;font-size:14px}
+.nf-soc{display:flex;gap:8px;margin-top:4px}
+.nf-soc a{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:#fff}
+.nf-soc a:hover{border-color:var(--yel);color:var(--yel)}
+.nf-soc svg{width:18px;height:18px}
+.nf-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:720px;margin:26px auto 0}
+.nf-cols nav{display:flex;flex-direction:column;align-items:center;gap:2px}
+.nf-cols h4{margin:0 0 6px;font:700 14px var(--h);color:#6fb0ff;letter-spacing:.04em}
+.nf-cols a{padding:5px 0;color:#dfe7ff;text-decoration:none;font-size:14px}
+.nf-cols a:hover{color:var(--yel)}
+.nf-bt{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 18px;margin-top:26px;padding-top:16px;border-top:1px solid rgba(143,180,255,.16);font-size:12.5px;color:var(--mute)}
+.nf-bt nav{display:flex;gap:14px}
+.nf-bt a{color:var(--mute);text-decoration:none}.nf-bt a:hover{color:#fff}
+.nf-giant{margin-top:clamp(8px,2vw,20px);white-space:nowrap;font:700 clamp(62px,16vw,280px)/.8 var(--h);letter-spacing:-.02em;height:.68em;overflow:hidden;user-select:none;color:transparent;
+background:linear-gradient(180deg,#3a6cf0,#1f46b8 40%,rgba(15,35,120,0) 92%);-webkit-background-clip:text;background-clip:text;-webkit-mask-image:linear-gradient(180deg,#000 25%,transparent);mask-image:linear-gradient(180deg,#000 25%,transparent)}
+@media(max-width:700px){
+.nf-help{flex-wrap:wrap;gap:10px;margin-top:64px}
+.nf-help .a{width:100%}
+.nf-help .btn{flex:1}
+.nf-help b{font-size:16px}
+.nf-cols a{font-size:13.5px}
+.nf{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){.nf-ring i,.nf-ring i::after{animation:none}}
+.ev-fs{margin-bottom:20px}
+.ev-fs .nx-fst{font-size:clamp(30px,4vw,48px)!important}
+.ev-sub{margin:0 0 14px;color:#ffd1dc;font-weight:600}
+.ev-fs .hacts{display:flex;flex-wrap:wrap;gap:10px}
+.ev-fs .hacts .btn{min-height:48px}
+.dz-fs{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 0;padding:8px 8px 8px 12px;border-radius:14px;border:1.5px solid rgba(255,77,109,.6);background:linear-gradient(90deg,#40081c,#1d0734)}
+.dz-fs::before{content:"";position:absolute;inset:0 -40px 0 0;background:repeating-linear-gradient(-45deg,rgba(255,77,109,.12) 0 10px,transparent 10px 20px);animation:dzmv 1.2s linear infinite;z-index:0}
+@keyframes dzmv{from{transform:translateX(-28.3px)}to{transform:none}}
+.dz-fs>*{position:relative;z-index:1}
+.dz-fs .b{display:inline-flex;align-items:center;gap:6px;font:700 15px var(--h);font-style:italic;color:#fff}
+.dz-fs .b svg{width:18px;height:18px;color:var(--yel)}
+.dz-fs .t{display:flex;gap:4px}
+.dz-fs .t span{min-width:36px;padding:4px 0;border-radius:9px;background:#12000b;border:1px solid rgba(255,77,109,.7);text-align:center;font:700 18px var(--h);color:#ff5c7a;text-shadow:0 0 10px rgba(255,60,90,.8)}
+@media(max-width:1023px){
+.top,.bbar,.dial{transition:transform .3s ease,opacity .3s}
+body.nx-hide .top{transform:translateY(-110%)}
+body.nx-hide .bbar{transform:translateY(calc(100% + 70px));opacity:0}
+.dial{bottom:calc(98px + env(safe-area-inset-bottom))!important}
+body.nx-hide .dial{transform:translateY(74px)}
+}
+.sat .st b{background:none!important;border:0!important;padding:0!important;border-radius:0!important;box-shadow:none!important}
+.nf-ring{display:none!important}
+.nf-tag{position:relative;display:inline-block;padding:0 4px}
+.nf-tag::after{content:"";display:block;width:min(260px,60%);height:3px;margin:14px auto 0;border-radius:3px;background:linear-gradient(90deg,transparent,#FEE500,transparent);box-shadow:0 0 12px rgba(254,229,0,.6)}
+@media(max-width:700px){.nf-tag{font-size:30px}.nf-in{padding-top:44px}.nf-help{margin-top:56px}}
 </style>
 </head>
 <body>
@@ -4503,11 +4575,11 @@ main .btn,.page .btn{min-height:46px!important;font-size:15px!important;border-r
 <!-- ================= HALAMAN: FLASH SALE ================= -->
 <section class="page wrap" id="pg-flash" hidden aria-labelledby="fsTitle">
  <nav class="crumb" aria-label="Breadcrumb"><a href="#beranda" aria-label="Beranda"><svg><use href="#i-home"/></svg></a><span class="sep">›</span><b>Event</b></nav>
- <div class="panel hero2 pink" style="--a1:#F0436A;--a2:#8B5CF6">
-  <div class="art2" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#ff6b8b"><use href="#i-fire"/></svg></div>
-  <h1 class="pt" id="fsTitle">Flash Sale <span>Gempar</span></h1>
-  <p class="psub" style="color:#ffd1dc">Akun diskon dan reward hologram. Selalu on point.</p>
-  <div class="cdbox" aria-label="Sisa waktu"><small>BERAKHIR</small><span id="fsH">00</span><i>:</i><span id="fsM">00</span><i>:</i><span id="fsS">00</span></div>
+ <div class="nx-fs ev-fs">
+  <div class="nx-fsh"><h1 class="nx-fst" id="fsTitle"><span class="bolt" aria-hidden="true"><svg><use href="#i-bolt"/></svg></span>FLASH <b>SALE</b><i class="dot" aria-hidden="true"></i></h1>
+   <div class="cd nx-fcd" aria-label="Sisa waktu flash sale"><span id="fsH">00</span><span id="fsM">00</span><span id="fsS">00</span></div></div>
+  <div class="nx-fbar" aria-hidden="true"><i></i></div>
+  <p class="ev-sub">Akun diskon sampai 40%, tetap bergaransi.</p>
   <div class="hacts"><a class="btn btn-y" href="#fsList" id="fsGo"><svg class="ico"><use href="#i-fire"/></svg>Lihat akun promo</a><a class="btn btn-o" href="#redeem"><svg class="ico"><use href="#i-gift"/></svg>Klaim redeem hologram</a></div>
  </div>
  <div class="sech" id="fsList"><h3>Akun <span>promo</span></h3><span class="live">LIVE</span></div>
@@ -4761,41 +4833,39 @@ main .btn,.page .btn{min-height:46px!important;font-size:15px!important;border-r
 <section class="page wrap" id="pg-tos" hidden aria-labelledby="tosTitle"><div class="legal"></div></section>
 <section class="page wrap" id="pg-priv" hidden aria-labelledby="prTitle"><div class="legal"></div></section>
 
-<footer class="foot nx-ft">
- <div class="sky">
-  <p class="tagline">SELALU ON <span>POINT</span>
-   <svg viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="200" cy="54" rx="196" ry="34" fill="none" stroke="#4C86FF" stroke-width="3" opacity=".8" transform="rotate(-4 200 54)"/></svg>
-  </p>
+<footer class="nf" aria-label="Footer">
+ <div class="nf-sky" aria-hidden="true">
+  <div class="nf-planet"></div>
+  <div class="nf-ring"><i></i></div>
  </div>
- <div class="fbody">
-  <div class="wrap">
-   <div class="helpcard">
-    <img src="data:image/webp;base64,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" alt="">
-    <div class="t"><b>Butuh bantuan?</b><span class="small">Admin Rapspoint siap bantu 24 jam, tanpa login.</span></div>
-    <div class="acts"><a class="btn btn-y" href="#" data-cs>Live chat admin</a><a class="btn btn-ai" href="#" data-ai><svg class="ico"><use href="#i-spark"/></svg>Tanya Raps AI</a></div>
-   </div>
-   <div class="nx-ftg">
-    <div class="nx-ftb">
-     <a class="logo" href="#beranda"><img class="mark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAAsCAYAAAAuCEsgAAADDklEQVR42t2aPWgUQRTHf7snih+NQYiFIahIoigSLBRREBHBKoUpjIVwCH7EMl0kWGhhoSCCEU1hocYiCGohgbNQC1NokhOUi+JHEEU0IAhqId49C3dhXXZnZnfnlmweDLczb/6z739v9t2bt+eICAFZAvykmNID3PY7TohYBdhDccXxL9zAYHfBSQFcjfLYZ2AlxZd1wBvfY2fnCSmAB77HOoEa80uOOiKyDSh5D14p8Oz5Y47XdwJjbmDMDbWwPrhO1HX4PsE1SoE4EL7HTmBHbBQJRcWiSB9wSaE/VkRiLcBHYHGM/hOwyi2gt84pSAHsDv+OFUH2AmWF/ibwuojPWA3oNMk8FkQou4GtwB+gDjS860ZMvx7SNUJj9YixuHnjCqNPakgd/q8nIlFtVPKXAzG2ICJrNdiZMCZuoY6cSd1VkEJExjT4NabEEJHTORJbqrCjV4O9FoXTBY8ZoL3JAeEEMKQIBg3To0pQdOF+oMmknipIAVzR4A9lSanuA/s02fRgSmJvgdkY3RbgmQL7AtiUhVgXMKmZsxF4admbH4A2hb7NS61IsxUBpoALmjkTlkkNaEgNq0glzTxmgRWajPuyBVLLgW9pAkZSj5kGkiFL3rqn0fcaVXUS5oqPvQNenNwCDhqss9DL0Bd5n37bANxQ4MaB7c0gZhJIWoGvMbo7Xi6aVlRrp96KfiAZ1sxRET+SgdR5U1KqJFjXfmnSnB4F9niKlOt7UhvTEuszMEaFryQktj8vYojIhMaYiwpsewJSY2nsy0Ksy8AoV4HvNyTWkjcxROS6xqiqBv9Egz+V1jYbNQ/dAruARzG6DmBaVUZLa5Rr6TylkocK3SuvlhEl5Wxfd7at6LdpzZYa1OCrofmjWW2yVX4zyUhUietmoBroLyPjm1VbBdMpYEQzp6LQPQfOeNf9Nl4X2y6YSsYDaQ1Yb8MQtwmFmSwH0rItQ5pR4n4HrM7hQJo7sayBhLm4FU0DyUgRPWYaSFoTna/mgMdMA8lk0bZisLjzPmL8B/AF+M2/vwk1Rf4CStU1sCJ0Y0QAAAAASUVORK5CYII=" alt="" style="height:32px"><span>RAPS<b>POINT</b></span></a>
-     <p>Top up, jual beli akun, dan joki game. PT Raps Maju Bersama, Bekasi.</p>
-     <div class="nx-socs">
-      <a href="https://www.instagram.com/rapspoint_id/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @rapspoint_id"><svg><use href="#i-ig"/></svg></a>
-      <a href="https://www.tiktok.com/@official_rapspoint" target="_blank" rel="noopener noreferrer" aria-label="TikTok @official_rapspoint"><svg><use href="#i-tiktok"/></svg></a>
-      <a href="#" data-wa aria-label="Channel WhatsApp"><svg><use href="#i-wa"/></svg></a>
-      <a href="#cek-sosmed" aria-label="Cek kanal resmi"><svg><use href="#i-verify"/></svg></a>
-     </div>
-    </div>
-    <nav class="nx-ftcol" aria-label="Layanan"><h4>Layanan</h4><a href="#top-up">Top Up</a><a href="#beli-akun">Beli Akun</a><a href="#jual-akun">Jual Akun</a><a href="#joki-rank">Joki</a><a href="#redeem">Redeem</a></nav>
-    <nav class="nx-ftcol" aria-label="Bantuan"><h4>Bantuan</h4><a href="#lacak">Lacak pesanan</a><a href="#garansi">Garansi</a><a href="#bantuan">Pusat bantuan</a><a href="#cek-sosmed">Cek sosmed</a></nav>
-    <nav class="nx-ftcol" aria-label="Lainnya"><h4>Lainnya</h4><a href="#flash-sale">Promo</a><a href="#leaderboard">Leaderboard</a><a href="#artikel">Artikel</a><a href="#daftar-harga">Daftar harga</a></nav>
-   </div>
-   <div class="nx-ftbt">
-    <span>© 2026 RAPSPOINT · PT Raps Maju Bersama</span>
-    <nav aria-label="Legal"><a href="#syarat-ketentuan">Syarat &amp; Ketentuan</a><a href="#kebijakan-privasi">Privasi</a></nav>
+ <div class="wrap nf-in">
+  <p class="nf-tag">SELALU ON <b>POINT</b></p>
+  <div class="nf-help">
+   <img src="data:image/webp;base64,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" alt="">
+   <div class="t"><b>Butuh bantuan?</b><small>Admin siap 24 jam, tanpa login.</small></div>
+   <div class="a"><a class="btn btn-y" href="#" data-cs><svg class="ico"><use href="#i-chat"/></svg>Chat admin</a><a class="btn btn-ai" href="#" data-ai><svg class="ico"><use href="#i-spark"/></svg>Raps AI</a></div>
+  </div>
+  <div class="nf-brand">
+   <a class="logo" href="#beranda"><img class="mark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAAsCAYAAAAuCEsgAAADDklEQVR42t2aPWgUQRTHf7snih+NQYiFIahIoigSLBRREBHBKoUpjIVwCH7EMl0kWGhhoSCCEU1hocYiCGohgbNQC1NokhOUi+JHEEU0IAhqId49C3dhXXZnZnfnlmweDLczb/6z739v9t2bt+eICAFZAvykmNID3PY7TohYBdhDccXxL9zAYHfBSQFcjfLYZ2AlxZd1wBvfY2fnCSmAB77HOoEa80uOOiKyDSh5D14p8Oz5Y47XdwJjbmDMDbWwPrhO1HX4PsE1SoE4EL7HTmBHbBQJRcWiSB9wSaE/VkRiLcBHYHGM/hOwyi2gt84pSAHsDv+OFUH2AmWF/ibwuojPWA3oNMk8FkQou4GtwB+gDjS860ZMvx7SNUJj9YixuHnjCqNPakgd/q8nIlFtVPKXAzG2ICJrNdiZMCZuoY6cSd1VkEJExjT4NabEEJHTORJbqrCjV4O9FoXTBY8ZoL3JAeEEMKQIBg3To0pQdOF+oMmknipIAVzR4A9lSanuA/s02fRgSmJvgdkY3RbgmQL7AtiUhVgXMKmZsxF4admbH4A2hb7NS61IsxUBpoALmjkTlkkNaEgNq0glzTxmgRWajPuyBVLLgW9pAkZSj5kGkiFL3rqn0fcaVXUS5oqPvQNenNwCDhqss9DL0Bd5n37bANxQ4MaB7c0gZhJIWoGvMbo7Xi6aVlRrp96KfiAZ1sxRET+SgdR5U1KqJFjXfmnSnB4F9niKlOt7UhvTEuszMEaFryQktj8vYojIhMaYiwpsewJSY2nsy0Ksy8AoV4HvNyTWkjcxROS6xqiqBv9Egz+V1jYbNQ/dAruARzG6DmBaVUZLa5Rr6TylkocK3SuvlhEl5Wxfd7at6LdpzZYa1OCrofmjWW2yVX4zyUhUietmoBroLyPjm1VbBdMpYEQzp6LQPQfOeNf9Nl4X2y6YSsYDaQ1Yb8MQtwmFmSwH0rItQ5pR4n4HrM7hQJo7sayBhLm4FU0DyUgRPWYaSFoTna/mgMdMA8lk0bZisLjzPmL8B/AF+M2/vwk1Rf4CStU1sCJ0Y0QAAAAASUVORK5CYII=" alt="" style="height:30px"><span>RAPS<b>POINT</b></span></a>
+   <p>Top up, jual beli akun, dan joki game.</p>
+   <div class="nf-soc">
+    <a href="https://www.instagram.com/rapspoint_id/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @rapspoint_id"><svg><use href="#i-ig"/></svg></a>
+    <a href="https://www.tiktok.com/@official_rapspoint" target="_blank" rel="noopener noreferrer" aria-label="TikTok @official_rapspoint"><svg><use href="#i-tiktok"/></svg></a>
+    <a href="#" data-wa aria-label="Channel WhatsApp"><svg><use href="#i-wa"/></svg></a>
+    <a href="#cek-sosmed" aria-label="Cek kanal resmi"><svg><use href="#i-verify"/></svg></a>
    </div>
   </div>
+  <div class="nf-cols">
+   <nav aria-label="Layanan"><h4>Layanan</h4><a href="#top-up">Top Up</a><a href="#beli-akun">Beli Akun</a><a href="#jual-akun">Jual Akun</a><a href="#joki-rank">Joki</a><a href="#redeem">Redeem</a></nav>
+   <nav aria-label="Bantuan"><h4>Bantuan</h4><a href="#lacak">Lacak pesanan</a><a href="#garansi">Garansi</a><a href="#bantuan">Pusat bantuan</a><a href="#cek-sosmed">Cek sosmed</a></nav>
+   <nav aria-label="Lainnya"><h4>Lainnya</h4><a href="#flash-sale">Promo</a><a href="#leaderboard">Leaderboard</a><a href="#artikel">Artikel</a><a href="#daftar-harga">Daftar harga</a></nav>
+  </div>
+  <div class="nf-bt">
+   <span>© 2026 RAPSPOINT · PT Raps Maju Bersama, Bekasi</span>
+   <nav aria-label="Legal"><a href="#syarat-ketentuan">Syarat &amp; Ketentuan</a><a href="#kebijakan-privasi">Privasi</a></nav>
+  </div>
  </div>
- <div class="nx-giant" aria-hidden="true">RAPSPOINT</div>
+ <div class="nf-giant" aria-hidden="true">RAPSPOINT</div>
 </footer>
 
 <!-- launcher Rakit Akun ML (kiri bawah) -->
@@ -5566,7 +5636,7 @@ const renderDetail=slug=>{const a=ACC.find(x=>x.id.toLowerCase()===slug);if(!a)r
    </div>
    <div class="dx-buy">
     <div class="dx-pr"><div><small>Harga</small><b>${rp2(a.p)}</b></div>${a.old?`<div><s>${rp2(a.old)}</s><em>Hemat ${rp2(a.old-a.p)}</em></div>`:''}</div>
-    <div class="dbuy"><button class="btn btn-y" id="daBuy" ${a.sold?'disabled':''}>${a.sold?'Sudah terjual':'Beli sekarang'}${a.sold?'':'<svg class="ico"><use href="#i-arrow"/></svg>'}</button><button class="btn btn-o" id="daCart" type="button" aria-label="Tambah ke keranjang" ${a.sold?'disabled':''}><svg class="ico"><use href="#i-cart"/></svg></button></div>
+    ${a.old&&!a.sold?`<div class="dz-fs"><span class="b"><svg><use href="#i-bolt"/></svg>FLASH SALE</span><span class="t" data-fscd></span></div>`:''}<div class="dbuy"><button class="btn btn-y" id="daBuy" ${a.sold?'disabled':''}>${a.sold?'Sudah terjual':'Beli sekarang'}${a.sold?'':'<svg class="ico"><use href="#i-arrow"/></svg>'}</button><button class="btn btn-o" id="daCart" type="button" aria-label="Tambah ke keranjang" ${a.sold?'disabled':''}><svg class="ico"><use href="#i-cart"/></svg></button></div>
     <div class="dmini"><button type="button" data-cmp="${a.id}" aria-pressed="${CMP.includes(a.id)}"><svg><use href="#i-scale"/></svg><span class="cl">Bandingkan</span></button><a href="#" data-cs><svg><use href="#i-chat"/></svg>Nego</a></div>
    </div>
    <div class="dz-tr"><span><svg><use href="#i-bolt"/></svg>Kirim kilat</span><span><svg><use href="#i-tag"/></svg>Harga jujur</span><span><svg><use href="#i-head"/></svg>Admin 24 jam</span><span><svg><use href="#i-shield"/></svg>Aman selamanya</span></div>
@@ -6494,6 +6564,27 @@ $$('.nx-jkbox').forEach(el=>el.classList.add('nx-io'));
 /* ---------- RINGAN: animasi berhenti saat tidak terlihat ---------- */
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('nx-pz',!x.isIntersecting)),{rootMargin:'100px'});
  $$('.nx-fs,.lz,.nx-jkbox').forEach(el=>io.observe(el))}
+}
+
+/* ================= v12 ================= */
+{
+/* countdown flash sale di semua tempat [data-fscd] + bar waktu */
+const two=n=>String(n).padStart(2,'0');
+const fsAll=()=>{const n=new Date(),e=new Date(n);e.setHours(24,0,0,0);const s=Math.max(0,(e-n)/1000|0),h=two(s/3600|0),m=two((s%3600)/60|0),sc=two(s%60);
+ document.querySelectorAll('[data-fscd]').forEach(el=>{el.innerHTML=`<span>${h}</span><span>${m}</span><span>${sc}</span>`});
+ document.querySelectorAll('.nx-fbar i').forEach(el=>el.style.width=Math.max(2,(e-n)/864e5*100).toFixed(2)+'%')};
+fsAll();setInterval(()=>{if(!document.hidden)fsAll()},1000);
+addEventListener('hashchange',()=>setTimeout(fsAll,0));
+
+/* HP: navbar atas & bawah ngumpet saat scroll ke bawah, muncul saat scroll ke atas */
+const mq=matchMedia('(max-width:1023px)');let ly=scrollY,acc=0;
+addEventListener('scroll',()=>{const y=scrollY,d=y-ly;ly=y;
+ if(!mq.matches||document.querySelector('dialog[open]')||document.body.classList.contains('dial-open')){document.body.classList.remove('nx-hide');return}
+ if(y<120){document.body.classList.remove('nx-hide');acc=0;return}
+ acc=(Math.sign(d)===Math.sign(acc))?acc+d:d;
+ if(acc>24)document.body.classList.add('nx-hide');else if(acc<-16)document.body.classList.remove('nx-hide')},{passive:true});
+addEventListener('hashchange',()=>document.body.classList.remove('nx-hide'));
+$('#orb')&&$('#orb').addEventListener('click',()=>document.body.classList.remove('nx-hide'));
 }
 
 }
